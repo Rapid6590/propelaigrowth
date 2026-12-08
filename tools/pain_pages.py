@@ -8,7 +8,7 @@ SITE = 'https://propelaigrowth.com'
 ORG_ID = SITE + '/#org'
 DATA = json.loads((pathlib.Path(__file__).parent / 'data' / 'pain_pages.json').read_text(encoding='utf-8'))
 PLANNED = ['SOP 寫清楚了，為什麼現場還是照舊？', '民眾為什麼不來辦、不配合？', '價格怎麼開、怎麼談，客戶才不會只比便宜？',
-           '送樣了，然後為什麼就沒下文？', '新人來了，為什麼沒人帶？', '加了購物車，為什麼沒結帳？']
+           '新人來了，為什麼沒人帶？', '加了購物車，為什麼沒結帳？']   # 送樣題 2026-12-08 George 取消
 
 def rd(p): return (ROOT / p).read_text(encoding='utf-8')
 def wr(p, s):
@@ -94,7 +94,7 @@ for a in DATA:
 
 # 索引頁
 # 分組（2026-11-18 George：跟選題器一樣分成對客人／對員工／對民眾，不要一長串）。新題目加進對應那一組的關鍵字。
-GROUPS = [('對客人', ['提案', '價格', '送樣', '購物車']), ('對員工', ['AI 工具', 'SOP', '新人']), ('對民眾', ['民眾'])]
+GROUPS = [('對客人', ['提案', '價格', '購物車']), ('對員工', ['AI 工具', 'SOP', '新人']), ('對民眾', ['民眾'])]
 def group_of(title):
     for g, keys in GROUPS:
         if any(k in title for k in keys): return g
