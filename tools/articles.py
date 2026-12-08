@@ -103,7 +103,7 @@ empty = '' if LIVE else f'<div class="menu"><div class="empty">第一篇整理�
 idx_body = f'''<!-- wf:top --><nav class="wf-crumb" aria-label="你在哪裡"><a href="/">首頁</a><span>›</span><b>文章</b></nav><!-- /wf:top -->
     <span class="pill">文章</span>
     <h1>一個畫面，一個看法，一個問句</h1>
-    <p class="lead">每週幾篇，從一件日常的小事看「為什麼講了三次，他還是沒做」。先在 <a href="{LI}" target="_blank" rel="noopener">LinkedIn</a> 發，這裡留一份；每篇結尾接回對應的常見卡點。</p>
+    <p class="lead">每週一篇，從一件日常的小事看「為什麼講了三次，他還是沒做」。先在 <a href="{LI}" target="_blank" rel="noopener">LinkedIn</a> 發，這裡留一份；每篇結尾接回對應的常見卡點。</p>
     <div class="art-list">{items}</div>{empty}
     <div class="nav"><a href="/q/" class="prev">← 常見卡點</a><a href="/contact/">留下一件事 →</a></div>
 '''
