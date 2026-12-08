@@ -292,7 +292,7 @@ def page(key, body, title=None, desc=None, extra_head='', wrap=True, nav_current
 </main>
   <footer class="sitefoot">
     <div><b>Propel AI｜啟進智能決策有限公司</b>｜統一編號 61933866｜台北市忠孝東路五段 1-2 號 12 樓｜<a href="mailto:george.chen@propelaigrowth.com">george.chen@propelaigrowth.com</a></div>
-    <div>歐洲 MINDWORX SURF™ Method 授權講師與教練｜尊重您的決定；未經同意，不進行後續行銷聯繫。</div>
+    <div>歐洲 MINDWORX SURF™ Method 授權講師與教練</div>
     <div class="disc">課程頁與課前說明為課前說明，實際安排以報價單與開課前確認為準；本公司保留調整課程內容與進行方式之權利。</div>
   </footer>
 </div>
