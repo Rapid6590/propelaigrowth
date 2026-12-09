@@ -609,7 +609,7 @@ about = '''
       <li><b>方法</b><span>PROPEL™ 六站流程：Pinpoint、Reconstruct、Obstacle、Prescribe、Experiment、Loop——從模糊問題走到可測試方案</span></li>
       <li><b>教材</b><span>八個痛點、150 份模組教材；半天六題、全天十二題，每題一個決定、一條規律、三個案例、一段 AI 提示詞</span></li>
       <li><b>資料庫</b><span>整理好的 67 種常見卡點與 101 種改法，是 AI 工具與講義背後的底</span></li>
-      <li><b>夥伴</b><span>歐洲 MINDWORX：2015 年成立的行為經濟學顧問公司，現於歐洲與北美設點，服務過 Allianz、Generali、UniCredit、Zurich 等集團旗下公司；Propel AI 是其 SURF™ Method 台灣授權講師與教練</span></li>
+      <li><b>夥伴</b><span>歐洲 MINDWORX：2015 年成立的行為經濟學顧問公司，現於歐洲與北美設點，服務過歐洲的保險、銀行與電信業者；Propel AI 是其 SURF™ Method 台灣授權講師與教練</span></li>
     </ul>
     <h2>誰來上課</h2>
     <div class="who"><img class="av" src="/assets/george.jpg" alt="George Chen" width="56" height="56"><div><h3>George Chen 陳朝智｜創辦人・行為設計師，親自授課</h3><p>芝加哥大學 Booth 商學院 MBA（With Honors，前 20% 畢業），修過 2017 諾貝爾經濟學獎得主 Richard Thaler 的課；前 Oracle 香港／台灣區行銷總監、人力資源產品線亞太區行銷總監；歐洲 MINDWORX SURF™ Method 授權講師與教練。「怎麼讓客戶願意往下走」，是他在 Oracle 多年一直面對的問題。</p></div></div>
@@ -830,7 +830,7 @@ en_about = """
       <li><b>Method</b><span>PROPEL™, six stations: Pinpoint, Reconstruct, Obstacle, Prescribe, Experiment, Loop. From a fuzzy problem to a fix you can test.</span></li>
       <li><b>Materials</b><span>Eight pain points and 150 teaching materials. Six topics in a half day, twelve in a full day. Each topic covers one decision, one principle, three cases and one AI prompt.</span></li>
       <li><b>Library</b><span>67 common sticking points and 101 fixes. This is what sits underneath both the AI tool and the handouts.</span></li>
-      <li><b>Partner</b><span>MINDWORX, a European behavioral economics consultancy founded in 2015 and now present in Europe and North America, with work for companies in the Allianz, Generali, UniCredit and Zurich groups. Propel AI is a licensed SURF™ Method trainer and coach in Taiwan.</span></li>
+      <li><b>Partner</b><span>MINDWORX, a European behavioral economics consultancy founded in 2015 and now present in Europe and North America, with work for insurers, banks and telecom companies in Europe. Propel AI is a licensed SURF™ Method trainer and coach in Taiwan.</span></li>
     </ul>
     <h2>Who teaches</h2>
     <div class="who"><img class="av" src="/assets/george.jpg" alt="George Chen" width="56" height="56"><div><h3>George Chen｜Founder &amp; Behavioral Designer</h3><p>George teaches every session himself. He holds an MBA from the University of Chicago Booth School of Business (with Honors, top 20% of the class), where he took a course taught by Richard Thaler, the 2017 Nobel laureate in economics. He spent many years at Oracle, as Marketing Director for Oracle Hong Kong and Taiwan and as APAC Applications Campaign Lead, and he is a licensed trainer and coach for the MINDWORX SURF™ Method. "How do you get a customer to take the next step?" was the question his teams worked on at Oracle year after year.</p></div></div>
