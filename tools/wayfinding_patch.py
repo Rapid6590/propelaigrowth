@@ -31,6 +31,7 @@ STEPS = [
         ('/how/', '怎麼看問題', '數字是結果；可以動手的是行為。四個例子'),
         ('/ai/', 'AI 時代', 'AI 做得出東西；東西不會自己變成行為。我們跟 AI 的關係'),
         ('/articles/', '文章', '一個畫面、一個看法、一個問句'),
+        ('/notes/', '研究筆記', '一篇講一項研究：問什麼、怎麼做、發現了什麼、能說到哪裡'),
         ('/calc/', '算算看', '每一關多一點，最後差多少？換成你的數字'),
         ('/downloads/', '一頁介紹下載', '各課程一頁介紹，可以帶走')]},
     {'name': '選一個開始', 'href': '/courses/', 'items': [
@@ -52,6 +53,7 @@ for st in STEPS:
 def locate(url):
     """回傳 (第幾步 1–4 或 None, 所在項目的網址或 None)"""
     if url == '/courses/': return 3, None
+    if url == '/for-hr/': return 3, None   # 給人資與培訓窗口（1214）：不列在選單，但屬於「選一個開始」這一步
     for i, st in enumerate(STEPS, 1):
         for it in st['items']:
             if url == it[0] or url.startswith(it[0]): return i, it[0]

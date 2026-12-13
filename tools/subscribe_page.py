@@ -231,6 +231,11 @@ for f in sorted((ROOT / 'articles').glob('*/index.html')):
     if '<div class="art-next">' in s:
         s = s.replace('<div class="art-next">', block('article') + '\n    <div class="art-next">', 1); n += 1
     f.write_text(s, encoding='utf-8')
+for f in sorted((ROOT / 'notes').glob('*/index.html')):  # 研究筆記（1214）
+    s = strip(f.read_text(encoding='utf-8'))
+    if '<div class="art-next">' in s:
+        s = s.replace('<div class="art-next">', block('note') + '\n    <div class="art-next">', 1); n += 1
+    f.write_text(s, encoding='utf-8')
 for p, src in (('articles/index.html', 'articles'),):
     s = strip(rd(p)); i = s.rfind('<div class="nav">')
     wr(p, s[:i] + block(src) + '\n    ' + s[i:]); n += 1
