@@ -1,4 +1,4 @@
-# notes.py v0.1 (2026-12-14) — 研究筆記 /notes/<slug>/ ＋ 索引 /notes/
+# notes.py v0.2 (2026-12-14；v0.2 頁面上的日期只顯示年月) — 研究筆記 /notes/<slug>/ ＋ 索引 /notes/
 # 用法：python3 tools/notes.py <站台根目錄>   （資料在 tools/data/notes.json；可重跑）。跑完再跑 subscribe_page.py（訂閱框）與 wayfinding_patch.py（選單）。
 # 規矩（George 1213–1214）：
 #   - 一篇講一項研究，600–900 字；署名陳朝智 George。比文章深一點，給想看依據的人；不放 LinkedIn、不下廣告。
@@ -22,7 +22,7 @@ def wr(p, s):
     f = ROOT / p; f.parent.mkdir(parents=True, exist_ok=True); f.write_text(s, encoding='utf-8')
 def esc(s): return html.escape(s, quote=True)
 def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False, separators=(',', ':')) + '</script>'
-def zhdate(d): y, m, dd = d.split('-'); return f'{y} 年 {int(m)} 月 {int(dd)} 日'
+def zhdate(d): y, m, dd = d.split('-'); return f'{y} 年 {int(m)} 月'  # v0.2（George 1214）：頁面上只寫年月，不寫日
 def ps(items): return ''.join(f'<p>{esc(t)}</p>' for t in items)
 
 tpl = rd('about/index.html')
