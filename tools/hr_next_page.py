@@ -7,6 +7,7 @@
 #   - 六題的答案都出自課前說明頁（/half-day/prep/、/workshop/prep/），不新增服務或承諾。課後陪跑不含在課程裡。
 #   - 價格照「半公開」：只寫試駕價，其他指到課前說明。
 #   - 信箱要寫出來並附複製鈕（有些公司的信箱設定不支援 mailto）。不放預約工具。
+#   - 手機版收掉頁首的四步選單（掃 QR 的人多半用手機，第一個畫面要直接看到標題與那段話）；頁尾多一個「看看官網其他地方」連到網站地圖。桌機版不變。
 #   - 影片、示範報告做好後加在「依據」後面；沒做好之前不放空格。
 import sys, re, html, pathlib
 ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else '.').resolve()
@@ -67,7 +68,8 @@ CSS = '''
 .pg-hrn .home-notes small{display:block;color:var(--mute);font-size:13.5px;margin-top:2px}
 .hrn-more{display:block;margin:10px 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none;color:var(--navy-text,var(--navy));font-weight:700}
 .hrn-more:hover{border-color:var(--orange)}.hrn-more span{float:right;color:var(--orange);font-size:13px}
-@media (max-width:640px){.hrn-start{grid-template-columns:1fr}}
+@media (max-width:640px){.hrn-start{grid-template-columns:1fr}.pg-hrn .wf-nav{display:none}}
+.hrn-site{display:none}@media (max-width:640px){.hrn-site{display:block}}
 /* /hrn:css */
 '''
 JS = '''<script>(function(){[].forEach.call(document.querySelectorAll('.hrn-copy'),function(b){var lbl=b.textContent;b.addEventListener('click',function(){var el=document.getElementById(b.getAttribute('data-from'));var t=el.textContent;var ok=function(){b.textContent='已複製';setTimeout(function(){b.textContent=lbl},2000)};var sel=function(){var r=document.createRange();r.selectNodeContents(el);var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){}};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,sel)}else{sel()}})})})();</script>'''
@@ -95,6 +97,7 @@ body = f'''    <span class="pill">{esc(PILL)}</span>
     <div class="hrn-mail"><span>寫信到</span><b id="hrn-mail-t">{MAIL}</b><button type="button" class="hrn-copy" data-from="hrn-mail-t">複製信箱</button><a class="hrn-copy" href="mailto:{MAIL}" style="text-decoration:none">開信件程式</a></div>
     <p class="note">需要正式的講師簡歷或課程提案（內訓審核、核銷或標案附件用），來信索取。</p>
     <a class="hrn-more" href="/for-hr/">這門課的完整說明<span>給人資與教育訓練窗口 →</span></a>
+    <a class="hrn-more hrn-site" href="/map/">看看官網其他地方<span>網站地圖 →</span></a>
 {JS}'''
 
 tpl = rd('about/index.html')
