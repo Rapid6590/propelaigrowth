@@ -1,4 +1,4 @@
-# big_decisions_page.py v0.3 (2026-11-18；v0.2 George 定「先一小時一題」，拿掉三小時；v0.3 按鈕下面加一行看得到的信箱與複製鈕——有些人的電腦按 mailto 沒反應) — /big-decisions/「大決定之前，該問的都問了嗎？」（決策品質線 DQ：給董事、獨立董事與高階主管）
+# big_decisions_page.py v0.4 (2026-12-14；v0.4 George：頁尾「先看我們怎麼看問題」拿掉——/how/ 講的是營運線的看法，跟這門課搭不起來；v0.2 George 定「先一小時一題」，拿掉三小時；v0.3 按鈕下面加一行看得到的信箱與複製鈕——有些人的電腦按 mailto 沒反應) — /big-decisions/「大決定之前，該問的都問了嗎？」（決策品質線 DQ：給董事、獨立董事與高階主管）
 # 用法：python3 tools/big_decisions_page.py <站台根目錄>   可重跑。順序：… → calc_page → picker_order_patch → big_decisions_page → wayfinding。
 # 規矩（George 1114–1118）：
 #   - 名稱＝痛點句「大決定之前，該問的都問了嗎？」；副標「後照鏡照不到的地方，先回頭看一眼」（朋友的原話：怕不知道自己不知道什麼、後照鏡盲點）。
@@ -174,7 +174,7 @@ body = f'''<span class="pill">給董事、獨立董事與高階主管</span>
 <li>進修時數是否認列，以主辦機構審核為準。</li>
 <li>費用與場次，來信談。</li>
 </ul>
-<div class="bd-cta"><a class="btn" href="{MAIL}">寫信談一場</a><a class="more" href="/how/">先看我們怎麼看問題 →</a></div>
+<div class="bd-cta"><a class="btn" href="{MAIL}">寫信談一場</a></div>
 <p class="bd-mail">按鈕沒反應的話，直接寄到：<span class="row"><b id="bd-addr">george.chen@propelaigrowth.com</b><button type="button" class="bd-copy" data-copy="george.chen@propelaigrowth.com">複製信箱</button></span>主旨寫「大決定之前」就可以。</p>
 <script>(function(){{var b=document.querySelector('.bd-copy');if(!b)return;b.addEventListener('click',function(){{var t=b.getAttribute('data-copy');var ok=function(){{b.textContent='已複製';setTimeout(function(){{b.textContent='複製信箱'}},2000)}};var sel=function(){{var r=document.createRange();r.selectNodeContents(document.getElementById('bd-addr'));var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{{document.execCommand('copy');ok()}}catch(e){{}}}};if(navigator.clipboard&&navigator.clipboard.writeText){{navigator.clipboard.writeText(t).then(ok,sel)}}else{{sel()}}}})}})();</script>
 </section>'''
