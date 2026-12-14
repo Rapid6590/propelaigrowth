@@ -3,7 +3,7 @@
 # 為什麼有這一頁（George 1214 14:30）：紙本 QR 原本連 /for-hr/，上半段跟紙本幾乎一樣，掃的人會覺得多做一個動作卻看到同樣的東西。
 # 規矩：
 #   - 這一頁只放紙本上沒有的：一段可以轉給主管的話、常被問到的六題、研究依據、怎麼開始。紙本講過的（能力名稱、四件事、形式與時數）不重複。
-#   - 不進選單、不進 sitemap、noindex。入口只有紙本 QR 與 /for-hr/ 底部的一個連結。
+#   - 不進選單、不進 sitemap、noindex，站內任何一頁都不連到它。唯一的入口是紙本 QR。
 #   - 六題的答案都出自課前說明頁（/half-day/prep/、/workshop/prep/），不新增服務或承諾。課後陪跑不含在課程裡。
 #   - 價格照「半公開」：只寫試駕價，其他指到課前說明。
 #   - 信箱要寫出來並附複製鈕（有些公司的信箱設定不支援 mailto）。不放預約工具。
@@ -110,13 +110,12 @@ h = h.replace(f'{SITE}/about/', SITE + URL).replace('class="pg-about"', 'class="
 if 'name="robots"' not in h: h = h.replace('</title>', '</title>\n<meta name="robots" content="noindex">', 1)
 wr('for-hr/next/index.html', h + '\n' + body + '\n' + rest)
 
-# /for-hr/ 底部加一個入口（接在 cta 前面）
+# /for-hr/ 不放入口（George 1214 15:10：從官網首頁或搜尋進來的人不能看到這一頁，否則「你手上那一頁」會很奇怪）。
+# 這一頁唯一的入口是紙本 QR。下面只負責把先前加過的連結清掉。
 p = 'for-hr/index.html'
-s = re.sub(r'<!-- hrn:link -->.*?<!-- /hrn:link -->\n?', '', rd(p), flags=re.S)
-link = f'<!-- hrn:link --><a class="hrn-more" href="{URL}" style="margin-bottom:18px">常被問到的六題、研究依據、怎麼開始<span>看這一頁 →</span></a><!-- /hrn:link -->\n'
-s = s.replace('    <div class="cta">', '    ' + link + '    <div class="cta">', 1)
+s = re.sub(r' *<!-- hrn:link -->.*?<!-- /hrn:link -->\n?', '', rd(p), flags=re.S)
 wr(p, s)
 
 css = re.sub(r'\n/\* hrn:css \*/.*?/\* /hrn:css \*/\n', '', rd('assets/site.css'), flags=re.S)
 wr('assets/site.css', css.rstrip('\n') + '\n' + CSS)
-print('hr_next_page v0.1: /for-hr/next/ 已產生；/for-hr/ 底部加一個入口')
+print('hr_next_page v0.1: /for-hr/next/ 已產生；站內不放入口')
