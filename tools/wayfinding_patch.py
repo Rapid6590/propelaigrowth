@@ -53,7 +53,7 @@ for st in STEPS:
 def locate(url):
     """回傳 (第幾步 1–4 或 None, 所在項目的網址或 None)"""
     if url == '/courses/': return 3, None
-    if url == '/for-hr/': return 3, None   # 給人資與培訓窗口（1214）：不列在選單，但屬於「選一個開始」這一步
+    if url.startswith('/for-hr/'): return 3, None   # 給人資與培訓窗口（1214）：不列在選單，但屬於「選一個開始」這一步
     for i, st in enumerate(STEPS, 1):
         for it in st['items']:
             if url == it[0] or url.startswith(it[0]): return i, it[0]
