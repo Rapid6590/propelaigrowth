@@ -21,16 +21,18 @@ DESC = '給老闆、經營團隊與高階主管：擴廠、大額投資、進新
 # (盲點區, 這一題, 會前多問這一句)
 QUESTIONS = [
     ('太有把握', '這份預估，該打幾折？', '同類的案子，後來做到幾成？'),
-    ('只看支持的證據', '大家都說好的案子，該多問什麼？', '誰負責講反方？講了嗎？'),
+    ('只看支持的證據', '大家都說好的案子，該多問什麼？', '案子不好在哪裡，每個人都說過了嗎？'),
     ('已經投了這麼多', '走到一半的案子，怎麼開口說停？', '如果今天才第一次看到它，還會投嗎？'),
 ]
 CHECKLIST = [
     '同類的案子，後來做到幾成？',
     '這份預測裡，最樂觀的假設是哪一個？',
-    '誰負責講反方？講了嗎？',
-    '如果一年後它失敗了，最可能的原因是什麼？',
-    '如果今天才第一次看到它，還會投嗎？',
+    '除了做與不做，桌上有第二個方案嗎？',
+    '案子不好在哪裡，每個人都說過了嗎？',
     '還沒開口的人，問過了嗎？',
+    '如果一年後它失敗了，最可能的原因是什麼？',
+    '哪幾個問題沒解決，我們就不做？',
+    '如果今天才第一次看到它，還會投嗎？',
 ]
 
 CSS = '''
@@ -67,7 +69,7 @@ CSS = '''
 .bd-sheet li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.5}
 .bd-sheet li:last-child{border-bottom:0}
 .bd-sheet li::before{content:"";flex:0 0 15px;height:15px;margin-top:3px;border:1.5px solid var(--mute);border-radius:3px}
-.bd-sheet li:nth-child(1)::before,.bd-sheet li:nth-child(2)::before,.bd-sheet li:nth-child(4)::before{background:var(--orange);border-color:var(--orange);box-shadow:inset 0 0 0 2.5px var(--card)}
+.bd-sheet li:nth-child(1)::before,.bd-sheet li:nth-child(2)::before,.bd-sheet li:nth-child(4)::before,.bd-sheet li:nth-child(6)::before{background:var(--orange);border-color:var(--orange);box-shadow:inset 0 0 0 2.5px var(--card)}
 .bd-do{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
 .bd-do>div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
 .bd-do h3{margin:0 0 6px;font-size:15px;color:var(--navy-text)}
@@ -152,7 +154,7 @@ body = f'''<span class="pill">給老闆、經營團隊與高階主管</span>
 <h2>帶走一張會前檢核表</h2>
 <div class="bd-two">
 <div><p>課堂上勾出來的問題，最後收成一張表，放在提案資料的第一頁。下一次大決定拍板前，照著問一遍。</p>
-<p>表上的題目會依你們的提案格式調整；這裡看到的是示意。橘色三格，是一小時場會練到的。</p></div>
+<p>表上的題目會依你們的提案格式調整；這裡看到的是示意。橘色四格，是一小時場會練到的。</p></div>
 <div class="bd-sheet"><h3>大決定・會前檢核表</h3><ul>{sheet}</ul></div>
 </div>
 </section>

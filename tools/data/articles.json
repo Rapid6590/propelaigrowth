@@ -312,5 +312,51 @@
       "第一頁放的，是你們的公司，還是他的問題？"
     ],
     "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7536338926182232064/"
+  },
+  {
+    "slug": "who-names-the-first-number",
+    "no": 10,
+    "date": "2026-12-16",
+    "title": "報價時，誰先開口說數字？",
+    "deck": "先開口，等於先給對方一把尺。一個五十年前的輪盤實驗，和你報價單第一行的關係。",
+    "images": [
+      [
+        "/assets/articles/10a.jpg",
+        "研究是什麼：先轉一個輪盤，一組人看到停在 10，另一組看到停在 65；接著兩組都被問同一題：聯合國裡，非洲國家佔幾成？"
+      ],
+      [
+        "/assets/articles/10b.jpg",
+        "結果：輪盤停在 10 的那一組，答案的中位數是 25%；停在 65 的那一組是 45%"
+      ],
+      [
+        "/assets/articles/10c.jpg",
+        "談判桌上也一樣：不管是買方還是賣方，先出價的那一邊結果比較好；第一個數字是最後成交價的強預測。先開口，等於先給對方一把尺"
+      ],
+      [
+        "/assets/articles/10d.jpg",
+        "報價單上常有同一件事：客戶問大概多少，你答看規格、你們預算抓多少，之後每一版報價都在跟他說的那個數字比。三格：想不想、順不順手、有沒有提醒"
+      ]
+    ],
+    "image_after": [
+      2,
+      3,
+      6
+    ],
+    "related_q": [
+      "price-not-just-cheaper"
+    ],
+    "quiz": true,
+    "draft": false,
+    "source": "Tversky, A. & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185(4157), 1124–1131；Galinsky, A. D. & Mussweiler, T. (2001). First offers as anchors: The role of perspective-taking and negotiator focus. Journal of Personality and Social Psychology, 81(4), 657–669.",
+    "body": [
+      "常見的做法是：先問客戶預算，再報價。\n研究看到的是另一回事。",
+      "五十年前的實驗，受試者面前轉一個輪盤，停在 10 或 65，接著問：聯合國裡非洲國家佔幾成？輪盤停在 10 的那一組，答案的中位數是 25%；停在 65 的那一組，是 45%。（Tversky & Kahneman, 1974, Science 185）一個跟題目無關的數字，把答案拉開了二十個百分點。",
+      "談判桌上也一樣。Galinsky 與 Mussweiler 讓受試者兩兩談價：不管是買方還是賣方，先開口出價的那一邊，最後拿到的條件比較好；第一個數字，是最後成交價的強預測。（Galinsky & Mussweiler, 2001, Journal of Personality and Social Psychology, 81(4)）",
+      "報價單上常有同一件事。\n客戶問：大概多少？\n你答：看規格，你們預算抓多少？\n於是第一個數字是他說的。\n之後每一版報價，都在跟那個數字比。",
+      "先開口，等於先給對方一把尺。",
+      "他想不想？來問價的，多半想。\n做起來順不順手？他要拿一個數字回去比；第一個出現的，就成了他的尺。\n該做的那一秒，有沒有提醒？報價單第一行放的，是你最想讓他當基準的方案，還是最便宜的那個？",
+      "你上一次報價，第一個數字是誰說的？"
+    ],
+    "linkedin": "https://www.linkedin.com/feed/update/urn:li:activity:7538868037748187136/"
   }
 ]
