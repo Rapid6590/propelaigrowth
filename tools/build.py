@@ -25,8 +25,8 @@ TITLE = {'home':'Propel AI 啟進智能決策｜行為經濟學・行為設計�
          'about':'關於 Propel AI', 'contact':'聯絡我們', 'articles':'文章', 'clients':'客戶怎麼說',
          'en':'Propel AI｜Behavioral economics and AI for business teams', 'en-how':'How we think', 'en-about':'About Propel AI', 'en-contact':'Contact'}
 DESC = {'home':'用行為經濟學和 AI，先不急著加預算，讓你想要的行為更容易發生。行為設計課程與工作坊：59 分鐘試駕、半天課・全天課、全天工作坊、SURF™ 原廠班。',
-        'trial':'59 分鐘到你公司上：一個小實驗、一題半天課、寫下你最想先讓誰做什麼。NT$ 8,900（未稅），上限 30 人。',
-        'half':'用你本來就在做的決定當題目：半天六個決定、全天十二個決定，每題一個規律、三個案例、一次判斷、一段 AI 提示詞。',
+        'trial':'59 分鐘到你公司上：一個小實驗、半天課的一個決定、寫下你最想先讓誰做什麼。NT$ 8,900（未稅），上限 30 人。',
+        'half':'用你本來就在做的決定當題目：半天六個決定、全天十二個決定，每個決定配一個規律、三個案例、一次判斷、一段 AI 提示詞。',
         'ws':'帶一個推不動的痛點來，走五站，當場拍板一個小規模、可以追蹤數字的試驗。每場上限 16 人。',
         'surf':'歐洲 MINDWORX 的方法，主題只有一個：怎麼讓客戶說 YES。台灣授權講師中文授課，發原廠結業證書。',
         'how':'數字是結果；可以動手的是行為。環境→行為→指標，每個指標背後都是一條行為鏈。',
@@ -469,7 +469,7 @@ home = f"""
       <p class="eyebrow">01</p>
       <h2>你也卡在這裡嗎？</h2>
       <div class="tiles">
-        <a class="tile" href="/half-day/#sample"><span class="k">客人</span><b>「提案做得再好，客戶還是說我再想想。」</b><span class="go">看這一題怎麼上 →</span></a>
+        <a class="tile" href="/half-day/#sample"><span class="k">客人</span><b>「提案做得再好，客戶還是說我再想想。」</b><span class="go">看這個怎麼上 →</span></a>
         <a class="tile" href="/workshop/#case"><span class="k">員工</span><b>「AI 工具買了，規矩訂了，就是沒人用。」</b><span class="go">看一個案例怎麼走 →</span></a>
         <a class="tile" href="/how/"><span class="k">現場</span><b>「SOP 寫得很清楚，現場還是照舊。」</b><span class="go">看我們怎麼看 →</span></a>
       </div>
@@ -514,7 +514,7 @@ home = f"""
       <p class="eyebrow">05</p>
       <h2>不是一份講義，是做好的教材和工具</h2>
       <div class="thumbs">
-        <a class="main" href="/half-day/#sample"><img src="/assets/demo/ys-1.jpg" alt="模組課一題的決定頁" width="1024" height="576"><span>模組課一個決定的第一頁 <em>示意</em></span></a>
+        <a class="main" href="/half-day/#sample"><img src="/assets/demo/ys-1.jpg" alt="模組課一個決定的第一頁" width="1024" height="576"><span>模組課一個決定的第一頁 <em>示意</em></span></a>
         <a href="/half-day/#sample"><img src="/assets/demo/ys-7_t.jpg" alt="每個決定帶走的 AI 提示詞頁" width="640" height="360"><span>每個決定帶走的 AI 提示詞</span></a>
         <a href="/workshop/#sample"><img src="/assets/demo/pm2-06_t.jpg" alt="工作坊的小試驗卡" width="453" height="640"><span>工作坊帶走的試驗卡</span></a>
       </div>

@@ -21,7 +21,7 @@ for f in sorted(ROOT.glob('**/index.html')):
     # 把關 → 帶你一起判斷（全站用語規則 1112）
     s = s.replace('講師把關', '講師帶你一起判斷')
     if rel == 'index.html':
-        s = s.replace('<a class="tile" href="/half-day/#sample"><span class="k">客人</span><b>「提案做得再好，客戶還是說我再想想。」</b><span class="go">看這一題怎麼上 →</span></a>',
+        s = s.replace('<a class="tile" href="/half-day/#sample"><span class="k">客人</span><b>「提案做得再好，客戶還是說我再想想。」</b><span class="go">看這個怎麼上 →</span></a>',
                       '<a class="tile" href="/q/proposal-no-reply/"><span class="k">客人</span><b>「提案做得再好，客戶還是說我再想想。」</b><span class="go">看直接回答 →</span></a>')
         s = s.replace('<a class="tile" href="/workshop/#case"><span class="k">員工</span><b>「AI 工具買了，規矩訂了，就是沒人用。」</b><span class="go">看一個案例怎麼走 →</span></a>',
                       '<a class="tile" href="/q/ai-tool-not-used/"><span class="k">員工</span><b>「AI 工具買了，規矩訂了，就是沒人用。」</b><span class="go">看直接回答 →</span></a>')
