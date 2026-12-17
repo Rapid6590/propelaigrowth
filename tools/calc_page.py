@@ -239,7 +239,7 @@ HEAD, REST = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
 title = '行為複利算算看：每一關多一點，最後差多少？'
 desc = '行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。三條示範：賣給消費者、賣給企業客戶、讓民眾辦得成。不用留資料。'
 h = HEAD
-h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啟進智能決策</title>', h)
+h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啓進智能決策</title>', h)
 h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)
 h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + esc(title) + '｜Propel AI', h)
 h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)

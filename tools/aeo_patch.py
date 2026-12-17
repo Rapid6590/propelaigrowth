@@ -32,7 +32,7 @@ Q_DIFF, Q_BUDGET, Q_TIME, Q_DESIGN, Q_BE, Q_AI, Q_HOW = (pick(k) for k in ['差�
 
 # 兩題新寫（文字取自關於頁導言與各課程頁的說明；v0.1 待 George 核）
 Q_WHAT = ('Propel AI 是做什麼的？',
-          'Propel AI（啟進智能決策）透過課程與工作坊，教團隊運用行為經濟學和 AI，找出客戶不往下談、同仁沒有行動的原因，再調整流程、訊息與做決定的環境。'
+          'Propel AI（啓進智能決策）透過課程與工作坊，教團隊運用行為經濟學和 AI，找出客戶不往下談、同仁沒有行動的原因，再調整流程、訊息與做決定的環境。'
           '常見的題目有三種：提案做了，客戶卻遲遲沒有下一步；AI 工具買了，團隊卻沒有用起來；SOP 寫清楚了，現場還是照舊。')
 Q_COURSES = ('有哪些課？從哪一個開始？',
              '四種。<a href="/trial/">59 分鐘試駕</a>：到你公司上，每場 NT$8,900（未稅），上限 30 人。'
@@ -58,7 +58,7 @@ def put_ld(s, obj):
 # ---------- 2. /faq/ 頁（外框借關於頁） ----------
 tpl = strip_marked(strip_marked(rd('about/index.html'), 'ld'), 'foot')
 head, rest = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
-T_FAQ = '常見問題｜Propel AI 啟進智能決策'
+T_FAQ = '常見問題｜Propel AI 啓進智能決策'
 D_FAQ = 'Propel AI 是做什麼的、跟再講一遍和給獎勵差在哪、要花多少預算、多久看得到變化、課怎麼上：九個問題，直接回答。'
 head = re.sub(r'<title>.*?</title>', f'<title>{T_FAQ}</title>', head)
 head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + D_FAQ, head)
@@ -97,16 +97,16 @@ for p, (qs, anchor) in PLACE.items():
     wr(p, s.replace(anchor, block(qs) + anchor, 1))
 
 # ---------- 4. 結構化資料 ----------
-ORG = {'@type': 'Organization', '@id': ORG_ID, 'name': 'Propel AI', 'legalName': '啟進智能決策有限公司',
-       'alternateName': ['Propel AI 啟進智能決策', '啟進智能決策'], 'url': SITE + '/', 'logo': SITE + '/assets/og.png',
+ORG = {'@type': 'Organization', '@id': ORG_ID, 'name': 'Propel AI', 'legalName': '啓進智能決策有限公司',
+       'alternateName': ['Propel AI 啓進智能決策', '啓進智能決策'], 'url': SITE + '/', 'logo': SITE + '/assets/og.png',
        'email': 'george.chen@propelaigrowth.com', 'taxID': '61933866', 'sameAs': ['https://www.linkedin.com/company/propelaigrowth/'],
-       'description': 'Propel AI 啟進智能決策：把行為經濟學的研究發現，轉成企業團隊能在工作上練習的步驟，再用實際數字觀察效果。',
+       'description': 'Propel AI 啓進智能決策：把行為經濟學的研究發現，轉成企業團隊能在工作上練習的步驟，再用實際數字觀察效果。',
        'address': {'@type': 'PostalAddress', 'streetAddress': '忠孝東路五段 1-2 號 12 樓', 'addressLocality': '台北市', 'addressCountry': 'TW'},
        'areaServed': 'TW', 'knowsAbout': ['行為經濟學', '行為設計', '企業培訓', 'AI 導入'],
        'founder': {'@type': 'Person', 'name': 'George Chen', 'alternateName': '陳朝智', 'jobTitle': '創辦人・行為設計師',
                    'sameAs': 'https://www.linkedin.com/in/propelai'}}
 for p, lang in [('index.html', 'zh-Hant'), ('en/index.html', 'en')]:
-    site = {'@type': 'WebSite', '@id': SITE + '/#site', 'url': SITE + '/', 'name': 'Propel AI 啟進智能決策', 'inLanguage': ['zh-Hant', 'en'], 'publisher': {'@id': ORG_ID}}
+    site = {'@type': 'WebSite', '@id': SITE + '/#site', 'url': SITE + '/', 'name': 'Propel AI 啓進智能決策', 'inLanguage': ['zh-Hant', 'en'], 'publisher': {'@id': ORG_ID}}
     wr(p, put_ld(rd(p), {'@context': 'https://schema.org', '@graph': [ORG, site]}))
 wr('about/index.html', put_ld(rd('about/index.html'), {'@context': 'https://schema.org', '@type': 'AboutPage', 'url': SITE + '/about/', 'inLanguage': 'zh-Hant', 'about': {'@id': ORG_ID}, 'mainEntity': ORG}))
 
@@ -118,7 +118,7 @@ for p, (name, u, load) in COURSES.items():
     inst = {'@type': 'CourseInstance', 'courseMode': 'Onsite', 'inLanguage': 'zh-Hant', 'instructor': {'@type': 'Person', 'name': 'George Chen'}}
     if load: inst['courseWorkload'] = load
     c = {'@context': 'https://schema.org', '@type': 'Course', '@id': SITE + u + '#course', 'name': name, 'description': meta_desc(s), 'url': SITE + u,
-         'inLanguage': 'zh-Hant', 'provider': {'@type': 'Organization', '@id': ORG_ID, 'name': 'Propel AI 啟進智能決策', 'url': SITE + '/'},
+         'inLanguage': 'zh-Hant', 'provider': {'@type': 'Organization', '@id': ORG_ID, 'name': 'Propel AI 啓進智能決策', 'url': SITE + '/'},
          'audience': {'@type': 'Audience', 'audienceType': '企業團隊、主管與決策者'}, 'hasCourseInstance': inst}
     if p.startswith('trial'):   # 只有試駕價格是全公開的（價格方案 B）
         c['offers'] = {'@type': 'Offer', 'price': '8900', 'priceCurrency': 'TWD', 'category': '企業包班（每場，未稅）', 'url': SITE + u}
@@ -161,9 +161,9 @@ sm = rd('sitemap.xml')
 if f'{SITE}/faq/' not in sm:
     sm = sm.replace(f'  <url><loc>{SITE}/about/</loc></url>\n', f'  <url><loc>{SITE}/faq/</loc></url>\n  <url><loc>{SITE}/about/</loc></url>\n')
     wr('sitemap.xml', sm)
-LL = ['# Propel AI 啟進智能決策', '',
+LL = ['# Propel AI 啓進智能決策', '',
       '> ' + text(Q_WHAT[1]), '',
-      '公司：啟進智能決策有限公司（Propel AI），台北。創辦人 George Chen 親自授課；歐洲 MINDWORX SURF™ Method 授權講師與教練。',
+      '公司：啓進智能決策有限公司（Propel AI），台北。創辦人 George Chen 親自授課；歐洲 MINDWORX SURF™ Method 授權講師與教練。',
       '核心想法：數字是結果，可以動手的是行為；先改做決定當下的環境，不急著加預算。', '',
       '## 常見問題（直接回答）', '']
 for _, qs in GROUPS:

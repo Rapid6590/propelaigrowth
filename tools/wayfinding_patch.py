@@ -185,7 +185,7 @@ tpl = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', tpl)
 HEAD, REST = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
 def shell(url, cls, title, desc, body, noindex=True):
     h = HEAD
-    h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啟進智能決策</title>', h)
+    h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啓進智能決策</title>', h)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)
     h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + esc(title) + '｜Propel AI', h)
     h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)

@@ -136,7 +136,7 @@ def frame(url, cls, title, desc, body, noindex=False):
     tpl = re.sub(r'<!-- wf:top -->.*?<!-- /wf:top -->\n?', '', tpl, flags=re.S)
     tpl = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', tpl)
     head, rest = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
-    h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啟進智能決策</title>', head)
+    h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啓進智能決策</title>', head)
     h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)
     h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + esc(title) + '｜Propel AI', h)
     h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)
@@ -208,7 +208,7 @@ frame('/subscribe/hidden-yes/', 'pg-subscribe pg-landing', '客戶有興趣，�
 plat = esc(PLATFORM_NAME) if PLATFORM_NAME else '（寄信平台名稱，定案後填入）'
 body = f'''    <span class="pill">隱私說明</span>
     <h1>隱私說明</h1>
-    <p class="lead">啟進智能決策有限公司（Propel AI）依個人資料保護法告知：</p>
+    <p class="lead">啓進智能決策有限公司（Propel AI）依個人資料保護法告知：</p>
     <ul>
       <li><b>收什麼：</b>訂閱電子報時你留的 Email（和你是從哪一頁訂閱的）；用聯絡表單時你填的姓名、Email 和內容。</li>
       <li><b>做什麼用：</b>寄送電子報（裡面有時會提到我們的課程與活動）；回覆你的來信。</li>

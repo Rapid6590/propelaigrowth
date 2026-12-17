@@ -114,7 +114,7 @@ tpl = re.sub(r'<!-- aeo:ld -->.*?<!-- /aeo:ld -->\n?', '', tpl, flags=re.S)
 tpl = re.sub(r'<!-- wf:top -->.*?<!-- /wf:top -->\n?', '', tpl, flags=re.S)
 tpl = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', tpl)
 head, rest = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
-h = re.sub(r'<title>.*?</title>', f'<title>{esc(TITLE)}｜{esc(PILL)}｜Propel AI 啟進智能決策</title>', head)
+h = re.sub(r'<title>.*?</title>', f'<title>{esc(TITLE)}｜{esc(PILL)}｜Propel AI 啓進智能決策</title>', head)
 h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(DESC), h)
 h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + esc(TITLE) + '｜Propel AI', h)
 h = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(DESC), h)

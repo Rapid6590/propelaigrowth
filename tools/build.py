@@ -19,7 +19,7 @@ URL = {'home':'/preview/' if PREVIEW else '/', 'trial':'/trial/', 'half':'/half-
        'trial-prep':'/trial/prep/', 'half-prep':'/half-day/prep/', 'ws-prep':'/workshop/prep/', 'surf-prep':'/surf/prep/',
        'about':'/about/', 'contact':'/contact/', 'articles':'/articles/', 'clients':'/clients/',
        'en':'/en/', 'en-how':'/en/how/', 'en-about':'/en/about/', 'en-contact':'/en/contact/'}
-TITLE = {'home':'Propel AI 啟進智能決策｜行為經濟學・行為設計工作坊', 'trial':'59 分鐘試駕', 'half':'半天課・全天課', 'ws':'全天工作坊', 'surf':'SURF™ 原廠班',
+TITLE = {'home':'Propel AI 啓進智能決策｜行為經濟學・行為設計工作坊', 'trial':'59 分鐘試駕', 'half':'半天課・全天課', 'ws':'全天工作坊', 'surf':'SURF™ 原廠班',
          'how':'我們怎麼看問題', 'quiz':'兩分鐘小測驗', 'picker':'選題器', 'docs':'課程介紹下載',
          'trial-prep':'59 分鐘試駕 課前說明', 'half-prep':'半天課・全天課 課前說明', 'ws-prep':'全天工作坊 課前說明', 'surf-prep':'SURF™ 原廠班 課前說明',
          'about':'關於 Propel AI', 'contact':'聯絡我們', 'articles':'文章', 'clients':'客戶怎麼說',
@@ -251,7 +251,7 @@ FOOT_EN = '''
 def page(key, body, title=None, desc=None, extra_head='', wrap=True, nav_current=None, noindex=False):
     en = key.startswith('en')
     title = title or TITLE[key]; desc = desc or DESC.get(key, DESC['home'])
-    full = title if key in ('home','en') else (f'{title}｜Propel AI' if en else f'{title}｜Propel AI 啟進智能決策')
+    full = title if key in ('home','en') else (f'{title}｜Propel AI' if en else f'{title}｜Propel AI 啓進智能決策')
     url = SITE + URL[key]
     nav = ''.join(f'<a href="{h}"{" aria-current=\"page\"" if (nav_current or URL[key])==h else ""}>{t}</a>' for h,t in (NAV_EN if en else NAV))
     alt = ALT.get(key)
@@ -271,7 +271,7 @@ def page(key, body, title=None, desc=None, extra_head='', wrap=True, nav_current
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="{url}">
 {'<meta name="robots" content="noindex,nofollow">' if (noindex or PREVIEW) else ''}
-<meta property="og:type" content="website"><meta property="og:site_name" content="{"Propel AI" if en else "Propel AI 啟進智能決策"}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="{"Propel AI" if en else "Propel AI 啓進智能決策"}">
 <meta property="og:title" content="{html.escape(full)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:url" content="{url}"><meta property="og:image" content="{SITE}/assets/{OGIMG.get(key,"og.png")}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -283,7 +283,7 @@ def page(key, body, title=None, desc=None, extra_head='', wrap=True, nav_current
 <body class="pg-{key}">
 <div class="wrap">
   <header class="sitehead">
-    <a class="wordmark" href="{URL['en'] if en else URL['home']}">PROPEL AI<small>{'Behavioral economics × behavior design × AI' if en else '啟進智能決策｜行為經濟學 × 行為設計 × AI'}</small></a>
+    <a class="wordmark" href="{URL['en'] if en else URL['home']}">PROPEL AI<small>{'Behavioral economics × behavior design × AI' if en else '啓進智能決策｜行為經濟學 × 行為設計 × AI'}</small></a>
     <nav class="sitenav" aria-label="{'Main menu' if en else '主選單'}">{nav}</nav>
   </header>
 <main>
@@ -291,7 +291,7 @@ def page(key, body, title=None, desc=None, extra_head='', wrap=True, nav_current
     foot = FOOT_EN if en else '''
 </main>
   <footer class="sitefoot">
-    <div><b>Propel AI｜啟進智能決策有限公司</b>｜統一編號 61933866｜台北市忠孝東路五段 1-2 號 12 樓｜<a href="mailto:george.chen@propelaigrowth.com">george.chen@propelaigrowth.com</a></div>
+    <div><b>Propel AI｜啓進智能決策有限公司</b>｜統一編號 61933866｜台北市忠孝東路五段 1-2 號 12 樓｜<a href="mailto:george.chen@propelaigrowth.com">george.chen@propelaigrowth.com</a></div>
     <div>歐洲 MINDWORX SURF™ Method 授權講師與教練</div>
     <div class="disc">課程頁與課前說明為課前說明，實際安排以報價單與開課前確認為準；本公司保留調整課程內容與進行方式之權利。</div>
   </footer>
@@ -616,14 +616,14 @@ about = '''
     <p class="note">更多經歷與認證，見 George 的 <a href="https://www.linkedin.com/in/propelai" target="_blank" rel="noopener">LinkedIn</a>。需要正式的講師簡歷（內訓審核、核銷或標案附件用），來信 <a href="mailto:george.chen@propelaigrowth.com?subject=%E7%B4%A2%E5%8F%96%E8%AC%9B%E5%B8%AB%E7%B0%A1%E6%AD%B7">george.chen@propelaigrowth.com</a> 索取。SURF™ 是 MINDWORX 的方法；Propel AI 的課程與工作坊是我們自己設計的架構。</p>
     <h2>公司</h2>
     <ul class="facts">
-      <li><b>名稱</b><span>啟進智能決策有限公司（Propel AI）</span></li>
+      <li><b>名稱</b><span>啓進智能決策有限公司（Propel AI）</span></li>
       <li><b>統一編號</b><span>61933866</span></li>
       <li><b>地址</b><span>台北市忠孝東路五段 1-2 號 12 樓</span></li>
       <li><b>聯絡</b><span>george.chen@propelaigrowth.com｜<a href="/contact/">留下一件事</a></span></li>
     </ul>
     <div class="nav"><a href="/" class="prev">← 回首頁</a><a href="/how/">我們怎麼看問題 →</a></div>
 '''
-write('/about/', page('about', about, desc='Propel AI 啟進智能決策：把行為經濟學的研究發現，轉成企業團隊能在工作上練習的步驟，再用實際數字觀察效果。'))
+write('/about/', page('about', about, desc='Propel AI 啓進智能決策：把行為經濟學的研究發現，轉成企業團隊能在工作上練習的步驟，再用實際數字觀察效果。'))
 
 # ---------- contact ----------
 book = cfg.get('booking_url'); form = cfg.get('form_url')
@@ -837,7 +837,7 @@ en_about = """
     <p class="note">For more on George's background and certifications, see <a href="https://www.linkedin.com/in/propelai" target="_blank" rel="noopener">his LinkedIn profile</a>. To request a formal trainer CV, write to <a href="mailto:george.chen@propelaigrowth.com">george.chen@propelaigrowth.com</a>. SURF™ is MINDWORX's method; Propel AI's own courses and workshops are of our own design.</p>
     <h2>Company</h2>
     <ul class="facts">
-      <li><b>Name</b><span>Propel AI Co., Ltd.（啟進智能決策有限公司）</span></li>
+      <li><b>Name</b><span>Propel AI Co., Ltd.（啓進智能決策有限公司）</span></li>
       <li><b>Tax ID</b><span>61933866</span></li>
       <li><b>Address</b><span>12F, No. 1-2, Sec. 5, Zhongxiao E. Rd., Taipei, Taiwan</span></li>
       <li><b>Contact</b><span>george.chen@propelaigrowth.com｜<a href="/en/contact/">Tell us one thing</a></span></li>
@@ -903,9 +903,9 @@ urls = [URL[k] for k in ['home','how','trial','half','ws','surf','trial-prep','h
 (OUT/'404.html').write_text(page('home', '<span class="pill">404</span><h1>這一頁不在這裡</h1><p class="lead">可能是網址打錯，或這一頁搬家了。</p><div class="menu"><a class="choice" href="/"><span><span class="q">回首頁</span><span class="a">從「你現在是哪一種」開始</span></span><span class="go">→</span></a></div>', title='找不到這一頁', noindex=True), encoding='utf-8')
 (OUT/'.nojekyll').write_text('')
 if PREVIEW:
-    hold = '''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Propel AI 啟進智能決策</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
+    hold = '''<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Propel AI 啓進智能決策</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap">
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#003054;color:#fff;font-family:"Noto Sans TC",sans-serif;text-align:center;padding:24px}.w{max-width:520px}.wm{color:#F06000;letter-spacing:.32em;font-weight:900;font-size:14px}h1{font-size:clamp(26px,6vw,40px);line-height:1.3;margin:18px 0 10px}p{color:#DCE6EE;font-size:17px;line-height:1.7}a{color:#FFB880}</style></head>
-<body><div class="w"><div class="wm">PROPEL AI</div><h1>講了三次，<br>他還是沒做？</h1><p>先不急著加預算，讓你想要的行為更容易發生。</p><p>網站整理中。想先聊聊：<a href="mailto:george.chen@propelaigrowth.com">george.chen@propelaigrowth.com</a></p><p style="font-size:13px;color:#A7B4BE">啟進智能決策有限公司｜行為經濟學 × 行為設計 × AI</p></div></body></html>'''
+<body><div class="w"><div class="wm">PROPEL AI</div><h1>講了三次，<br>他還是沒做？</h1><p>先不急著加預算，讓你想要的行為更容易發生。</p><p>網站整理中。想先聊聊：<a href="mailto:george.chen@propelaigrowth.com">george.chen@propelaigrowth.com</a></p><p style="font-size:13px;color:#A7B4BE">啓進智能決策有限公司｜行為經濟學 × 行為設計 × AI</p></div></body></html>'''
     (OUT/'index.html').write_text(hold, encoding='utf-8')
     (OUT/'sitemap.xml').unlink()
 shutil.copy(pathlib.Path(__file__).parent/'og.png', OUT/'assets/og.png')
