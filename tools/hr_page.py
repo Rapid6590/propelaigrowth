@@ -89,7 +89,7 @@ body = f'''    <span class="pill">{esc(PILL)}</span>
     <ul class="hr-facts">{check}</ul>
     <p class="note">我們不保證成效數字，每家公司都要用自己的數字驗證。</p>
     <h2>誰來上</h2>
-    <div class="who"><img class="av" src="/assets/george.jpg" alt="George Chen" width="56" height="56"><div><h3>George Chen 陳朝智｜創辦人・行為設計師，親自授課</h3><p>芝加哥大學 Booth 商學院 MBA（With Honors，前 20% 畢業），曾受教於「行為經濟學之父」、2017 諾貝爾經濟學獎得主 Richard Thaler；前 Oracle 香港／台灣區行銷總監、人力資源產品線亞太區行銷總監；歐洲知名的消費者心理學顧問公司 MINDWORX 的 SURF™ Method 授權講師與教練。</p></div></div>
+    <div class="who"><img class="av" src="/assets/george.jpg" alt="George Chen" width="56" height="56"><div><h3>George Chen 陳朝智｜創辦人・行為設計師，親自授課</h3><p>芝加哥大學 Booth 商學院 MBA（With Honors，前 20% 畢業），曾受教於「行為經濟學之父」、2017 諾貝爾經濟學獎得主 Richard Thaler；歷任美商甲骨文（Oracle）亞太區人力資源產品線行銷總監、香港／台灣區行銷總監；歐洲知名的消費者心理學顧問公司 MINDWORX 的 SURF™ Method 授權講師與教練。</p></div></div>
     <p class="note">需要正式的講師簡歷與課程簡章（內訓審核、核銷或標案附件用），來信 <a href="mailto:{MAIL}">{MAIL}</a> 索取。SURF™ 是 MINDWORX 的方法；Propel AI 的課程與工作坊是我們自己設計的架構。</p>
     <div class="cta"><a class="btn primary" href="/contact/">留下一件主管推不動的事，我們回信</a><a class="btn secondary" href="/courses/">看四種開始的方式</a></div>
     <div class="nav"><a href="/courses/" class="prev">← 選一個開始</a><a href="/contact/">聊一聊 →</a></div>'''
