@@ -332,7 +332,7 @@ function renderR(){
   $('exitBody').textContent=nop?'歡迎寫信給我，我可以用一個你身邊的例子說明這個方法在處理什麼。':'把測驗結果 Email 給我，再補一句你現在的情況。我會回你一個可能卡住的地方，和一個可以先確認的問題。不談課；想了解試駕，再另外問。';
   $('exitHow').hidden=nop; $('exitHow').textContent='按「Email 給 George」會幫你把結果填進信裡；再加一句：你希望誰，在什麼時候，做哪一件事。';
   $('mailBtn').href='mailto:george.chen@propelaigrowth.com?subject='+encodeURIComponent('兩分鐘小測驗的結果')+'&body='+encodeURIComponent(summary()+'\n\n我現在的情況：\n\n我希望誰，在什麼時候，做哪一件事：\n');
-  $('trialBox').hidden=!fit; if(f){$('trialName').textContent='如果想親手試一次：59 分鐘試駕（'+TRIAL[f]+'）';$('trialNote').textContent='一堂付費的體驗課：實體上課、整場計價，你和你的團隊最多 30 人。先用行為經濟學的角度看一次你們卡住的那件事，再從半天課裡抽一題親手做一次。'+TRIAL[f]+'抽的那一題：「'+TOPIC[f]+'」。';}
+  $('trialBox').hidden=!fit; if(f){$('trialName').textContent='如果想親手試一次：59 分鐘試駕（'+TRIAL[f]+'）';$('trialNote').textContent='一堂付費的體驗課：實體上課、整場計價，你和你的團隊最多 30 人。先用行為經濟學的角度看一次你們卡住的那件事，再從半天課裡拿一個決定親手做一次。'+TRIAL[f]+'做的那個決定：「'+TOPIC[f]+'」。';}
   $('copyMsg').hidden=true;
   qshow('q-result'); $('vTitle').focus({preventScroll:true});
 }

@@ -143,11 +143,11 @@ body = f'''<span class="pill">給老闆、經營團隊與高階主管</span>
 </section>
 
 <section class="sec">
-<h2>三個盲點區，各練一題</h2>
+<h2>三個盲點區，各練一次</h2>
 <div class="bd-qs">{qs}</div>
-<p>每一題的走法都一樣：</p>
+<p>每一區的走法都一樣：</p>
 <ol class="bd-flow"><li>現場親自做一次小實驗</li><li>看研究怎麼說</li><li>勾一個你會先問的問題</li><li>放進你們的會前資料</li></ol>
-<p>每一題最後還有一段：提案交給 AI 之前怎麼問，拿到 AI 的建議之後怎麼看。</p>
+<p>每一區最後還有一段：提案交給 AI 之前怎麼問，拿到 AI 的建議之後怎麼看。</p>
 </section>
 
 <section class="sec">
@@ -171,7 +171,7 @@ body = f'''<span class="pill">給老闆、經營團隊與高階主管</span>
 <h2>怎麼排</h2>
 <ul class="bd-facts">
 <li>先從一小時開始：一個盲點區，完整走一遍。</li>
-<li>三題完整版另談。</li>
+<li>三區都走的完整版另談。</li>
 <li>可以排成經營團隊年度會議前的一堂、高階主管場，或社團與協會的一場演講。</li>
 <li>費用與場次，來信談。</li>
 </ul>

@@ -35,8 +35,8 @@ STEPS = [
         ('/calc/', '算算看', '每一關多一點，最後差多少？換成你的數字'),
         ('/downloads/', '一頁介紹下載', '各課程一頁介紹，可以帶走')]},
     {'name': '選一個開始', 'href': '/courses/', 'items': [
-        ('/trial/', '59 分鐘試駕', '到你公司，抽一題實際上一次', '/trial/prep/'),
-        ('/half-day/', '半天課・全天課', '六題或十二題，每題練一個決定', '/half-day/prep/'),
+        ('/trial/', '59 分鐘試駕', '到你公司，拿一個決定實際上一次', '/trial/prep/'),
+        ('/half-day/', '半天課・全天課', '練六個或十二個決定', '/half-day/prep/'),
         ('/workshop/', '全天工作坊', '帶自己的題目，PROPEL 六站走一遍', '/workshop/prep/'),
         ('/surf/', 'SURF™ 原廠班', 'MINDWORX 授權課程', '/surf/prep/'),
         ('/big-decisions/', '大決定之前', '給老闆、經營團隊與高階主管：大決定之前，該問的都問了嗎？'),

@@ -26,7 +26,7 @@ TITLE = {'home':'Propel AI 啟進智能決策｜行為經濟學・行為設計�
          'en':'Propel AI｜Behavioral economics and AI for business teams', 'en-how':'How we think', 'en-about':'About Propel AI', 'en-contact':'Contact'}
 DESC = {'home':'用行為經濟學和 AI，先不急著加預算，讓你想要的行為更容易發生。行為設計課程與工作坊：59 分鐘試駕、半天課・全天課、全天工作坊、SURF™ 原廠班。',
         'trial':'59 分鐘到你公司上：一個小實驗、一題半天課、寫下你最想先讓誰做什麼。NT$ 8,900（未稅），上限 30 人。',
-        'half':'用你本來就在做的決定當題目：半天六題、全天十二題，每題一個規律、三個案例、一次判斷、一段 AI 提示詞。',
+        'half':'用你本來就在做的決定當題目：半天六個決定、全天十二個決定，每題一個規律、三個案例、一次判斷、一段 AI 提示詞。',
         'ws':'帶一個推不動的痛點來，走五站，當場拍板一個小規模、可以追蹤數字的試驗。每場上限 16 人。',
         'surf':'歐洲 MINDWORX 的方法，主題只有一個：怎麼讓客戶說 YES。台灣授權講師中文授課，發原廠結業證書。',
         'how':'數字是結果；可以動手的是行為。環境→行為→指標，每個指標背後都是一條行為鏈。',
@@ -355,13 +355,13 @@ _ys = [
 ]
 HALF_DEMO = '''
     <section class="demo" id="sample">
-      <h2>一題長什麼樣（示意）</h2>
-      <p class="sub">取自模組「客人說『我再想想』，然後就沒下文」第六題〈報價之後：第幾天、用什麼理由跟進？〉。一題九頁、約 25 分鐘：前六頁課堂上走，後三頁帶回去用。點圖可放大。</p>
+      <h2>一個決定長什麼樣（示意）</h2>
+      <p class="sub">取自模組「客人說『我再想想』，然後就沒下文」第六個決定〈報價之後：第幾天、用什麼理由跟進？〉。一個決定九頁、約 25 分鐘：前六頁課堂上走，後三頁帶回去用。點圖可放大。</p>
       <div class="k">課堂上：一個決定 → 一個規律、三個案例 → 一次判斷</div>
       <div class="gal">''' + ''.join(fig(s,t,c,640,360) for s,t,c in _ys[:6]) + '''</div>
       <div class="k">帶走：AI 提示詞、延伸卡、設計案</div>
       <div class="gal">''' + ''.join(fig(s,t,c,640,360) for s,t,c in _ys[6:]) + '''</div>
-      <p class="note">示意頁面，非客戶實績；案例數字為公開研究（出處見各頁頁尾），台上只講方向與幅度。每題版面相同，內容依你挑的題目而定。</p>
+      <p class="note">示意頁面，非客戶實績；案例數字為公開研究（出處見各頁頁尾），台上只講方向與幅度。每個決定的版面相同，內容依你挑的題目而定。</p>
     </section>
 '''
 
@@ -502,8 +502,8 @@ home = f"""
       <p class="eyebrow">04</p>
       <h2>從你現在最想知道的那件事開始</h2>
       <div class="tiles two">
-        <a class="tile hot" href="/trial/"><span class="k">這個方法，對我們有沒有用？</span><b>59 分鐘試駕</b><span class="d">到你公司，抽一題實際上一次｜NT$ 8,900</span><span class="go">建議起點 →</span></a>
-        <a class="tile" href="/half-day/"><span class="k">哪幾個決定，團隊可以做得更好？</span><b>半天課・全天課</b><span class="d">六題或十二題，每題練一個決定</span><span class="go">看課程 →</span></a>
+        <a class="tile hot" href="/trial/"><span class="k">這個方法，對我們有沒有用？</span><b>59 分鐘試駕</b><span class="d">到你公司，拿一個決定實際上一次｜NT$ 8,900</span><span class="go">建議起點 →</span></a>
+        <a class="tile" href="/half-day/"><span class="k">哪幾個決定，團隊可以做得更好？</span><b>半天課・全天課</b><span class="d">練六個或十二個決定</span><span class="go">看課程 →</span></a>
         <a class="tile" href="/workshop/"><span class="k">我們這個題目，到底卡在哪？</span><b>全天工作坊</b><span class="d">帶自己的題目，帶走一張小試驗卡</span><span class="go">看工作坊 →</span></a>
         <a class="tile" href="/surf/"><span class="k">行銷業務要原廠方法與證書</span><b>歐洲 SURF™ 原廠班</b><span class="d">MINDWORX 原廠課程，中文授課</span><span class="go">看原廠班 →</span></a>
       </div>
@@ -514,14 +514,14 @@ home = f"""
       <p class="eyebrow">05</p>
       <h2>不是一份講義，是做好的教材和工具</h2>
       <div class="thumbs">
-        <a class="main" href="/half-day/#sample"><img src="/assets/demo/ys-1.jpg" alt="模組課一題的決定頁" width="1024" height="576"><span>模組課一題的第一頁 <em>示意</em></span></a>
-        <a href="/half-day/#sample"><img src="/assets/demo/ys-7_t.jpg" alt="每題帶走的 AI 提示詞頁" width="640" height="360"><span>每題帶走的 AI 提示詞</span></a>
+        <a class="main" href="/half-day/#sample"><img src="/assets/demo/ys-1.jpg" alt="模組課一題的決定頁" width="1024" height="576"><span>模組課一個決定的第一頁 <em>示意</em></span></a>
+        <a href="/half-day/#sample"><img src="/assets/demo/ys-7_t.jpg" alt="每個決定帶走的 AI 提示詞頁" width="640" height="360"><span>每個決定帶走的 AI 提示詞</span></a>
         <a href="/workshop/#sample"><img src="/assets/demo/pm2-06_t.jpg" alt="工作坊的小試驗卡" width="453" height="640"><span>工作坊帶走的試驗卡</span></a>
       </div>
       <div class="facts4">
         <div><b>150</b><span>份做好的教材</span></div>
         <div><b>67／101</b><span>種卡點／改法，條條有出處</span></div>
-        <div><b>AI</b><span>選題器、小測驗、每題提示詞</span></div>
+        <div><b>AI</b><span>選題器、小測驗、每個決定的提示詞</span></div>
         <div><b>MINDWORX</b><span>SURF™ 授權講師與教練</span></div>
       </div>
       <a class="more" href="/about/">George Chen 親自授課｜關於我們 →</a>
@@ -539,7 +539,7 @@ write(URL['home'], page('home', home, nav_current='/'))
 # ---------- downloads ----------
 DOCS = [
  ('trial','59 分鐘試駕　一頁介紹','正面：59 分鐘你會經歷的三件事、帶走什麼、費用與折抵。背面：我們怎麼看問題——三個改環境的例子，和「每個指標背後都是一條行為鏈」。','Propel_AI_59分鐘試駕_一頁介紹.pdf'),
- ('half','半天課・全天課　一頁介紹','半天六題、全天十二題，用你本來就在做的決定當題目：每題一個規律、三個案例、一次判斷、一段 AI 提示詞。背面是模組一覽與四個現成組合。','Propel_AI_半天課全天課_一頁介紹.pdf'),
+ ('half','半天課・全天課　一頁介紹','半天六個決定、全天十二個決定，都是你本來就在做的決定：每個決定配一個規律、三個案例、一次判斷、一段 AI 提示詞。背面是模組一覽與四個現成組合。','Propel_AI_半天課全天課_一頁介紹.pdf'),
  ('workshop','全天工作坊　一頁介紹','上午看懂行為的規律，下午帶你們自己的題目走五站，當場拍板一個小規模、可以追蹤數字的試驗。每場上限 16 人。','Propel_AI_全天工作坊_一頁介紹.pdf'),
  ('surf','SURF™ 原廠班　一頁介紹','歐洲 MINDWORX 的方法，主題只有一個：怎麼讓客戶說 YES。台灣授權講師中文授課，半天、全天都發原廠結業證書。','Propel_AI_SURF原廠班_一頁介紹.pdf'),
  ('propel','我們怎麼做：PROPEL™ 六站（兩頁）','第 1 頁：像看診一樣，先找出症狀背後卡在哪一步，再開處方。第 2 頁：從找行為到看數字的六站流程，工作坊就是照這條路走。','Propel_AI_PROPEL架構兩頁.pdf'),
@@ -607,7 +607,7 @@ about = '''
     <h2>方法、教材與夥伴</h2>
     <ul class="facts">
       <li><b>方法</b><span>PROPEL™ 六站流程：Pinpoint、Reconstruct、Obstacle、Prescribe、Experiment、Loop——從模糊問題走到可測試方案</span></li>
-      <li><b>教材</b><span>八個痛點、150 份模組教材；半天六題、全天十二題，每題一個決定、一條規律、三個案例、一段 AI 提示詞</span></li>
+      <li><b>教材</b><span>八個痛點、150 份模組教材；半天六個決定、全天十二個決定，每個決定配一條規律、三個案例、一段 AI 提示詞</span></li>
       <li><b>資料庫</b><span>整理好的 67 種常見卡點與 101 種改法，是 AI 工具與講義背後的底</span></li>
       <li><b>夥伴</b><span>MINDWORX：歐洲知名的消費者心理學顧問公司，2015 年成立，現於歐洲與北美設點，服務過歐洲的保險、銀行與電信業者；Propel AI 是其 SURF™ Method 台灣授權講師與教練</span></li>
     </ul>
