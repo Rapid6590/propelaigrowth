@@ -16,7 +16,7 @@ def esc(s): return html.escape(s, quote=True)
 
 TITLE = '大決定之前，該問的都問了嗎？'
 SUB = '後照鏡照不到的地方，先回頭看一眼。'
-DESC = '給老闆、經營團隊與高階主管：擴廠、大額投資、進新市場這類大決定，拍板前把研究上已知的三個盲點區各看過一遍，帶走一張會前檢核表。'
+DESC = '給老闆、董事、經營團隊與高階主管：擴廠、大額投資、進新市場這類大決定，拍板前把研究上已知的三個盲點區各看過一遍，帶走一張會前檢核表。'
 
 # (盲點區, 這一題, 會前多問這一句)
 QUESTIONS = [
@@ -124,7 +124,7 @@ qs = ''.join(f'<div class="bd-q"><span class="z"><i>{i}</i>{esc(z)}</span><b>{es
 sheet = ''.join(f'<li>{esc(x)}</li>' for x in CHECKLIST)
 MAIL = 'mailto:george.chen@propelaigrowth.com?subject=' + '%E5%A4%A7%E6%B1%BA%E5%AE%9A%E4%B9%8B%E5%89%8D%EF%BC%9A%E6%83%B3%E6%8E%92%E4%B8%80%E5%A0%B4'
 
-body = f'''<span class="pill">給老闆、經營團隊與高階主管</span>
+body = f'''<span class="pill">給老闆、董事、經營團隊與高階主管</span>
 <h1><span class="nb">大決定之前，</span><span class="nb">該問的都問了嗎？</span></h1>
 <p class="lead">{esc(SUB)}</p>
 <figure class="bd-fig">{SVG}</figure>
@@ -172,7 +172,7 @@ body = f'''<span class="pill">給老闆、經營團隊與高階主管</span>
 <ul class="bd-facts">
 <li>先從一小時開始：一個盲點區，完整走一遍。</li>
 <li>三區都走的完整版另談。</li>
-<li>可以排成經營團隊年度會議前的一堂、高階主管場，或社團與協會的一場演講。</li>
+<li>可以排在董事會後、經營團隊年度會議前，或是高階主管場、社團與協會的演講。</li>
 <li>費用與場次，來信談。</li>
 </ul>
 <div class="bd-cta"><a class="btn" href="{MAIL}">寫信談一場</a></div>
@@ -194,7 +194,7 @@ h = h.replace(f'{SITE}/about/', SITE + URL).replace('class="pg-about"', 'class="
 wr('big-decisions/index.html', h + '\n' + body + '\n' + REST)
 
 # 首頁「課程」那段底下加一條入口（冪等）；/courses/ 由 wayfinding_patch 取同一條
-STRIP = ('<!-- bd:home --><a class="bd-strip" href="/big-decisions/"><small>給老闆、經營團隊與高階主管</small>'
+STRIP = ('<!-- bd:home --><a class="bd-strip" href="/big-decisions/"><small>給老闆、董事、經營團隊與高階主管</small>'
          f'<b>{esc(TITLE)}</b><span>看這堂課 →</span></a><!-- /bd:home -->')
 home = re.sub(r'\s*<!-- bd:home -->.*?<!-- /bd:home -->', '', rd('index.html'), flags=re.S)
 m = re.search(r'(<section class="sec" id="courses">.*?<div class="links">.*?</div>)', home, re.S)
