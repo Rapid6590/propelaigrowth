@@ -1,4 +1,4 @@
-# notes.py v0.2 (2026-12-14；v0.2 頁面上的日期只顯示年月) — 研究筆記 /notes/<slug>/ ＋ 索引 /notes/
+# notes.py v0.3 (2026-12-20；v0.3 加 related：可指定站內連結。v0.2 頁面上的日期只顯示年月) — 研究筆記 /notes/<slug>/ ＋ 索引 /notes/
 # 用法：python3 tools/notes.py <站台根目錄>   （資料在 tools/data/notes.json；可重跑）。跑完再跑 subscribe_page.py（訂閱框）與 wayfinding_patch.py（選單）。
 # 規矩（George 1213–1214）：
 #   - 一篇講一項研究，600–900 字；署名陳朝智 George。比文章深一點，給想看依據的人；不放 LinkedIn、不下廣告。
@@ -70,6 +70,7 @@ for i, a in enumerate(LIVE):
     found = '<ol>' + ''.join(f'<li>{esc(t)}</li>' for t in a['found']) + '</ol>'
     srcs = ''.join(f'<p>{esc(t)}' + (f' <a href="{u}" target="_blank" rel="noopener">{esc(u)}</a>' if u else '') + '</p>' for t, u in a['sources'])
     links = [(f"/q/{q}/", '常見卡點：' + PAIN[q]['pain']) for q in a.get('related_q', []) if q in PAIN]
+    links += [(u, t) for u, t in a.get('related', [])]   # v0.3（1220）：可另外指定站內連結，例如大決定頁
     links.append(('/notes/', '全部研究筆記'))
     nxt = '<div class="art-next"><b>接著看</b>' + ''.join(f'<a href="{u}">{esc(t)} →</a>' for u, t in links) + '</div>'
     prev = LIVE[i - 1] if i > 0 else None

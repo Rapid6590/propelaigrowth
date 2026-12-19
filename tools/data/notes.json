@@ -176,5 +176,51 @@
       ["Beirne, A., Krishnan-Barman, S., & Woodhouse, L. (2026, November 3). How financial services can build agentic AI that customers can trust. Behavioural Insights Team.", "https://www.bi.team/publications/how-financial-services-can-build-agentic-ai-that-customers-can-trust/"]
     ],
     "related_q": ["ai-tool-not-used"]
+  },
+  {
+    "slug": "own-business-81-similar-39",
+    "no": 7,
+    "date": "2026-12-20",
+    "draft": false,
+    "kind": "期刊論文（同儕審查），另借用一篇論文的兩個名詞",
+    "title": "問自己的生意，81% 說七成以上會成；問同類的生意，只剩 39%",
+    "deck": "近三千位剛創業的人回答了兩個問題，差別只在問的是「你的」還是「跟你一樣的」。",
+    "ask": [
+      "做大決定的時候，心裡那個「幾成把握」，跟「同類的案子後來做到幾成」，是同一個數字嗎？"
+    ],
+    "how": [
+      "Cooper、Woo 與 Dunkelberg 1988 年發表在《Journal of Business Venturing》的論文。對象是 2,994 位剛當上老闆的人，都是美國一個中小企業組織（NFIB）的會員，1985 年春天填的問卷。填的時候，他們開業時間的中位數是 12 個月。",
+      "問卷裡有兩題，都是從「十次裡 0 次」到「十次裡 10 次」選一個。第一題：你的生意成功的機會有多少？第二題：任何一個跟你一樣的生意，成功的機會有多少？"
+    ],
+    "found": [
+      "問自己的生意，81% 的人選了七成以上，33% 選了十成。",
+      "問跟自己一樣的生意，選七成以上的只有 39%。",
+      "把每個人的兩個答案放在一起比：68% 覺得自己的機會比同類高，27% 覺得一樣，5% 覺得比較低。這一項不含 139 位有一題沒作答的人。",
+      "論文開頭整理了更早的幾份調查：新事業開業兩年後，34% 到 50% 已經停業或換了老闆；五年後是 50% 到 71%。",
+      "作者拿學歷、經驗、起始資金這類條件去對照，這些條件幾乎分不出誰比較樂觀。準備得沒那麼充分的人，樂觀的程度跟準備充分的人差不多。"
+    ],
+    "manager": [
+      "同一群人、同一種生意，差別只在問的是「你的」還是「跟你一樣的」。Kahneman 與 Lovallo 在 1993 年的論文裡，把這兩種看法叫做內部觀點與外部觀點：看自己的案子，看的是計畫與細節；看同類的案子，看的是後來的結果。",
+      "大決定的評估表上，營收預估、回收年限、幾種情境，都是內部觀點。常常少一欄：同類的案子，後來做到幾成？",
+      "所以不用去猜會議室裡誰太有把握。我們的做法是在表上多放這一欄，並且指定一個人去找這個數字。這是做法上的建議，不是這篇研究量到的結果。"
+    ],
+    "limits": "這是創業者自己填的估計，研究沒有追蹤這些人後來誰做成，所以說不出是誰估錯了。對象是 1985 年美國的小型事業主，更早那幾份調查的定義也各不相同；用在今天的投資案，要看自己找到的同類數字。",
+    "sources": [
+      [
+        "Cooper, A. C., Woo, C. Y., & Dunkelberg, W. C. (1988). Entrepreneurs' perceived chances for success. Journal of Business Venturing, 3(2), 97–108.",
+        "https://doi.org/10.1016/0883-9026(88)90020-1"
+      ],
+      [
+        "Kahneman, D., & Lovallo, D. (1993). Timid choices and bold forecasts: A cognitive perspective on risk taking. Management Science, 39(1), 17–31.",
+        "https://doi.org/10.1287/mnsc.39.1.17"
+      ]
+    ],
+    "related_q": [],
+    "related": [
+      [
+        "/big-decisions/",
+        "大決定之前，該問的都問了嗎？"
+      ]
+    ]
   }
 ]
