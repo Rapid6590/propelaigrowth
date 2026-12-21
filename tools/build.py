@@ -30,7 +30,7 @@ DESC = {'home':'用行為經濟學和 AI，先不急著加預算，讓你想要�
         'ws':'帶一個推不動的痛點來，走五站，當場拍板一個小規模、可以追蹤數字的試驗。每場上限 16 人。',
         'surf':'歐洲 MINDWORX 的方法，主題只有一個：怎麼讓客戶說 YES。台灣授權講師中文授課，發原廠結業證書。',
         'how':'數字是結果；可以動手的是行為。環境→行為→指標，每個指標背後都是一條行為鏈。',
-        'quiz':'三題、用點的、不用留資料。看看那件推不動的事能不能用這個方法處理。',
+        'quiz':'提案做了，客戶沒有下一步；AI 工具買了，團隊沒有用起來；SOP 寫清楚了，現場還是照舊。三題、用點的、不用留資料，看看那件推不動的事能不能用這個方法處理。',
         'picker':'三題答完，落到你的模組。十六個主題、四個現成組合。',
         'docs':'一頁介紹 PDF：59 分鐘試駕、半天課・全天課、全天工作坊、SURF™ 原廠班、PROPEL™ 六站。',
         'en':'Courses and workshops that bring behavioral economics and AI into everyday business decisions. Change the environment, not the person. Taipei, Taiwan.',
@@ -623,7 +623,7 @@ about = '''
     </ul>
     <div class="nav"><a href="/" class="prev">← 回首頁</a><a href="/how/">我們怎麼看問題 →</a></div>
 '''
-write('/about/', page('about', about, desc='Propel AI 啓進智能決策：把行為經濟學的研究發現，轉成企業團隊能在工作上練習的步驟，再用實際數字觀察效果。'))
+write('/about/', page('about', about, desc='Propel AI 啓進智能決策：把行為經濟學的研究發現，轉成企業團隊能在工作上練習的步驟，再用實際數字觀察效果。創辦人・行為設計師 George Chen 親自授課。'))
 
 # ---------- contact ----------
 book = cfg.get('booking_url'); form = cfg.get('form_url')
