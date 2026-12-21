@@ -34,6 +34,14 @@ CHAINS = [
         ('內部簽核通過', 60, 15, '替他準備給老闆的一頁，第一行寫不做的代價', False),
         ('到期續約', 70, 10, '到期前 90 天提醒，附一頁這一年的成果', False)],
      'src': '小而具體的請求、執行意圖、選項數與錨定、損失框架、預設與提醒時點。完整出處列在公司簡介與課堂講義。'},
+    {'id': 'ai', 'tab': 'AI 工具導入', 'start': 200, 'unit': '人', 'startLabel': '拿到帳號的同仁', 'endLabel': '取代原本的做法',
+     'gates': [
+        ('拿到帳號 → 第一週登入過', 60, 15, '帳號先開好，入口釘在他每天開的畫面', True),
+        ('登入過 → 拿一件真的工作試過', 50, 20, '指定一件事，寫下哪一天、用在哪一場會議', False),
+        ('試過 → 隔週又用了', 50, 20, '每組一位窗口，卡住時找得到人問', True),
+        ('隔週又用 → 一個月後還在用', 60, 15, '週會開頭，請同組同仁示範這週怎麼用', False),
+        ('還在用 → 取代原本的做法', 50, 10, '新範本設成預設，舊範本往後放', False)],
+     'src': '預設、寫下哪一天、卡住時找得到人（個案報告）、身邊的人怎麼做。完整出處列在公司簡介與課堂講義。'},
     {'id': 'gov', 'tab': '讓民眾辦得成', 'start': 10000, 'unit': '位', 'startLabel': '符合資格的民眾', 'endLabel': '辦成',
      'gates': [
         ('收到通知 → 決定要辦', 40, 15, '通知第一行寫要做什麼、哪一天前；屬實的話，加一句「多數人已經辦了」', False),
@@ -203,7 +211,7 @@ JS = r'''
 tabs = ''.join(f'<button type="button" role="tab" aria-selected="{"true" if i == 0 else "false"}">{esc(c["tab"])}</button>' for i, c in enumerate(CHAINS))
 body = f'''<span class="pill">行為複利｜算算看</span>
     <h1>每一關多一點，最後差多少？</h1>
-    <p class="lead">一件事要成，客人、員工或民眾得連過好幾關。十關各多 10%，乘起來是 2.6 倍；各少 10%，只剩 0.35——這就是行為複利。下面三條是示範，數字都可以改成你自己的。</p>
+    <p class="lead">一件事要成，客人、員工或民眾得連過好幾關。十關各多 10%，乘起來是 2.6 倍；各少 10%，只剩 0.35——這就是行為複利。下面四條是示範，數字都可以改成你自己的。</p>
     <div class="cc">
       <div class="cc-tabs" role="tablist" aria-label="選一條示範流程">{tabs}</div>
       <div class="cc-start"><label for="cc-start">從</label><input id="cc-start" type="number" inputmode="numeric" min="0" step="1" value="10000"><span id="cc-startlabel"></span><span class="note">開始</span></div>
@@ -237,7 +245,7 @@ tpl = re.sub(r'<!-- wf:top -->.*?<!-- /wf:top -->\n?', '', tpl, flags=re.S)
 tpl = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">', '', tpl)
 HEAD, REST = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
 title = '行為複利算算看：每一關多一點，最後差多少？'
-desc = '行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。三條示範：賣給消費者、賣給企業客戶、讓民眾辦得成。不用留資料。'
+desc = '行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。四條示範：賣給消費者、賣給企業客戶、AI 工具導入、讓民眾辦得成。不用留資料。'
 h = HEAD
 h = re.sub(r'<title>.*?</title>', f'<title>{esc(title)}｜Propel AI 啓進智能決策</title>', h)
 h = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), h)
@@ -254,4 +262,4 @@ if HOOK in home and 'calc:home' not in home:
 sm = rd('sitemap.xml')
 if f'{SITE}/calc/' not in sm:
     wr('sitemap.xml', sm.replace('</urlset>', f'  <url><loc>{SITE}/calc/</loc></url>\n</urlset>'))
-print('calc_page: /calc/ 已產生（三條示範鏈）；sitemap 已補')
+print('calc_page: /calc/ 已產生（四條示範鏈）；sitemap 已補')

@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>行為複利算算看：每一關多一點，最後差多少？｜Propel AI 啓進智能決策</title>
-<meta name="description" content="行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。三條示範：賣給消費者、賣給企業客戶、讓民眾辦得成。不用留資料。">
+<meta name="description" content="行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。四條示範：賣給消費者、賣給企業客戶、AI 工具導入、讓民眾辦得成。不用留資料。">
 <link rel="canonical" href="https://propelaigrowth.com/calc/">
 
 <meta property="og:type" content="website"><meta property="og:site_name" content="Propel AI 啓進智能決策">
-<meta property="og:title" content="行為複利算算看：每一關多一點，最後差多少？｜Propel AI"><meta property="og:description" content="行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。三條示範：賣給消費者、賣給企業客戶、讓民眾辦得成。不用留資料。">
+<meta property="og:title" content="行為複利算算看：每一關多一點，最後差多少？｜Propel AI"><meta property="og:description" content="行為複利：一件事要成，得連過好幾關。把每一關的通過率填進去，看每關多一點，乘起來差多少。四條示範：賣給消費者、賣給企業客戶、AI 工具導入、讓民眾辦得成。不用留資料。">
 <meta property="og:url" content="https://propelaigrowth.com/calc/"><meta property="og:image" content="https://propelaigrowth.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -28,9 +28,9 @@
 <main>
     <span class="pill">行為複利｜算算看</span>
     <h1>每一關多一點，最後差多少？</h1>
-    <p class="lead">一件事要成，客人、員工或民眾得連過好幾關。十關各多 10%，乘起來是 2.6 倍；各少 10%，只剩 0.35——這就是行為複利。下面三條是示範，數字都可以改成你自己的。</p>
+    <p class="lead">一件事要成，客人、員工或民眾得連過好幾關。十關各多 10%，乘起來是 2.6 倍；各少 10%，只剩 0.35——這就是行為複利。下面四條是示範，數字都可以改成你自己的。</p>
     <div class="cc">
-      <div class="cc-tabs" role="tablist" aria-label="選一條示範流程"><button type="button" role="tab" aria-selected="true">賣給消費者</button><button type="button" role="tab" aria-selected="false">賣給企業客戶</button><button type="button" role="tab" aria-selected="false">讓民眾辦得成</button></div>
+      <div class="cc-tabs" role="tablist" aria-label="選一條示範流程"><button type="button" role="tab" aria-selected="true">賣給消費者</button><button type="button" role="tab" aria-selected="false">賣給企業客戶</button><button type="button" role="tab" aria-selected="false">AI 工具導入</button><button type="button" role="tab" aria-selected="false">讓民眾辦得成</button></div>
       <div class="cc-start"><label for="cc-start">從</label><input id="cc-start" type="number" inputmode="numeric" min="0" step="1" value="10000"><span id="cc-startlabel"></span><span class="note">開始</span></div>
       <div class="cc-head" aria-hidden="true"><span>每一關</span><span class="cc-hf"><b>原本通過</b><i>%</i></span><span class="cc-hf"><i>+</i><b>多幾 %</b><i>%</i></span><span class="cc-ha"><b>之後</b><i>00%</i></span><span>先動</span><span></span></div>
       <div id="cc-rows"></div>
@@ -56,7 +56,7 @@
     </div>
 <script>
 (function(){
-  var CHAINS = [{"id":"b2c","tab":"賣給消費者","start":10000,"unit":"人","startLabel":"看到廣告的人","endLabel":"付款完成","gates":[["看到廣告 → 點進來",3,20,"「現省 300」改成「再兩天就少 300」",true],["進站 → 看到商品頁",60,15,"第一屏跟廣告說同一句話，只放一個主推入口",false],["商品頁 → 加入購物車",30,20,"放真實的購買數字，主推規格先選好",false],["購物車 → 開始結帳",40,20,"運費在第一頁就講，欄位從十個減到四個",true],["結帳 → 付款完成",85,5,"加一行保證，沒付完的一小時內提醒一次",false]],"src":"損失框架、選項數、描述性規範與預設、摩擦與揭露時點、提醒時點。完整出處列在公司簡介與課堂講義。"},{"id":"b2b","tab":"賣給企業客戶","start":100,"unit":"家","startLabel":"名單上的客戶","endLabel":"續約","gates":[["約到做決定的人",20,15,"請求小而具體，加一句「不方便也沒關係」",true],["同意下一步",50,20,"會議結束前寫下日期、誰做什麼",false],["報價後選定方案",40,25,"方案給三個不給八個，標出多數客戶選的那個",true],["內部簽核通過",60,15,"替他準備給老闆的一頁，第一行寫不做的代價",false],["到期續約",70,10,"到期前 90 天提醒，附一頁這一年的成果",false]],"src":"小而具體的請求、執行意圖、選項數與錨定、損失框架、預設與提醒時點。完整出處列在公司簡介與課堂講義。"},{"id":"gov","tab":"讓民眾辦得成","start":10000,"unit":"位","startLabel":"符合資格的民眾","endLabel":"辦成","gates":[["收到通知 → 決定要辦",40,15,"通知第一行寫要做什麼、哪一天前；屬實的話，加一句「多數人已經辦了」",false],["決定要辦 → 找到申請入口",50,20,"連結直接到申請表，不先到機關首頁",true],["找到入口 → 開始填",60,20,"機關查得到的資料，經同意後先帶入；12 欄減到 3 欄",true],["開始填 → 送出",70,10,"表單最後留一格：「你打算哪一天送件？」",false],["送出 → 辦成（含補件）",80,10,"補件通知寫明缺哪一件、哪一天前、從哪裡補",false]],"src":"通知信措辭與社會規範、少一步、預先帶入資料、寫下哪一天、具體指示。完整出處列在公司簡介與課堂講義。"}];
+  var CHAINS = [{"id":"b2c","tab":"賣給消費者","start":10000,"unit":"人","startLabel":"看到廣告的人","endLabel":"付款完成","gates":[["看到廣告 → 點進來",3,20,"「現省 300」改成「再兩天就少 300」",true],["進站 → 看到商品頁",60,15,"第一屏跟廣告說同一句話，只放一個主推入口",false],["商品頁 → 加入購物車",30,20,"放真實的購買數字，主推規格先選好",false],["購物車 → 開始結帳",40,20,"運費在第一頁就講，欄位從十個減到四個",true],["結帳 → 付款完成",85,5,"加一行保證，沒付完的一小時內提醒一次",false]],"src":"損失框架、選項數、描述性規範與預設、摩擦與揭露時點、提醒時點。完整出處列在公司簡介與課堂講義。"},{"id":"b2b","tab":"賣給企業客戶","start":100,"unit":"家","startLabel":"名單上的客戶","endLabel":"續約","gates":[["約到做決定的人",20,15,"請求小而具體，加一句「不方便也沒關係」",true],["同意下一步",50,20,"會議結束前寫下日期、誰做什麼",false],["報價後選定方案",40,25,"方案給三個不給八個，標出多數客戶選的那個",true],["內部簽核通過",60,15,"替他準備給老闆的一頁，第一行寫不做的代價",false],["到期續約",70,10,"到期前 90 天提醒，附一頁這一年的成果",false]],"src":"小而具體的請求、執行意圖、選項數與錨定、損失框架、預設與提醒時點。完整出處列在公司簡介與課堂講義。"},{"id":"ai","tab":"AI 工具導入","start":200,"unit":"人","startLabel":"拿到帳號的同仁","endLabel":"取代原本的做法","gates":[["拿到帳號 → 第一週登入過",60,15,"帳號先開好，入口釘在他每天開的畫面",true],["登入過 → 拿一件真的工作試過",50,20,"指定一件事，寫下哪一天、用在哪一場會議",false],["試過 → 隔週又用了",50,20,"每組一位窗口，卡住時找得到人問",true],["隔週又用 → 一個月後還在用",60,15,"週會開頭，請同組同仁示範這週怎麼用",false],["還在用 → 取代原本的做法",50,10,"新範本設成預設，舊範本往後放",false]],"src":"預設、寫下哪一天、卡住時找得到人（個案報告）、身邊的人怎麼做。完整出處列在公司簡介與課堂講義。"},{"id":"gov","tab":"讓民眾辦得成","start":10000,"unit":"位","startLabel":"符合資格的民眾","endLabel":"辦成","gates":[["收到通知 → 決定要辦",40,15,"通知第一行寫要做什麼、哪一天前；屬實的話，加一句「多數人已經辦了」",false],["決定要辦 → 找到申請入口",50,20,"連結直接到申請表，不先到機關首頁",true],["找到入口 → 開始填",60,20,"機關查得到的資料，經同意後先帶入；12 欄減到 3 欄",true],["開始填 → 送出",70,10,"表單最後留一格：「你打算哪一天送件？」",false],["送出 → 辦成（含補件）",80,10,"補件通知寫明缺哪一件、哪一天前、從哪裡補",false]],"src":"通知信措辭與社會規範、少一步、預先帶入資料、寫下哪一天、具體指示。完整出處列在公司簡介與課堂講義。"}];
   var $ = function(id){ return document.getElementById(id); };
   var state = null, MAXG = 7, MING = 2;
   function clone(c){ return {id:c.id, start:c.start, unit:c.unit, startLabel:c.startLabel, endLabel:c.endLabel, src:c.src,
