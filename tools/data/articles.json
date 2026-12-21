@@ -1,6 +1,7 @@
 [
   {
     "slug": "discount-wont-fix-a-stalled-car",
+    "theme": "b2b",
     "no": 1,
     "date": "2026-11-11",
     "title": "折扣救不了拋錨的車",
@@ -41,6 +42,7 @@
   },
   {
     "slug": "still-in-the-box",
+    "theme": "ai",
     "no": 2,
     "date": "2026-11-13",
     "title": "員工說「很好用」，抽屜裡還在包裝盒裡",
@@ -72,6 +74,7 @@
   },
   {
     "slug": "let-me-think-about-it",
+    "theme": "b2b",
     "no": 3,
     "date": "2026-11-18",
     "title": "報價完，客戶那句「我再想想」，等於再見嗎？",
@@ -102,6 +105,7 @@
   },
   {
     "slug": "how-many-options-on-a-quote",
+    "theme": "b2b",
     "no": 4,
     "date": "2026-11-20",
     "title": "報價單上，該放幾個方案？",
@@ -147,6 +151,7 @@
   },
   {
     "slug": "sop-nobody-opens",
+    "theme": "sop",
     "no": 5,
     "date": "2026-11-25",
     "title": "SOP 寫滿一整本，現場沒人翻",
@@ -179,6 +184,7 @@
   },
   {
     "slug": "three-hours-what-stayed",
+    "theme": "training",
     "no": 6,
     "date": "2026-11-27",
     "title": "我講了三小時，留下來的是他們動過手的那幾分鐘",
@@ -210,6 +216,7 @@
   },
   {
     "slug": "trained-but-it-happened-again",
+    "theme": "sop",
     "no": 7,
     "date": "2026-12-02",
     "title": "合規訓練上了一輪又一輪，違規還是發生",
@@ -239,6 +246,7 @@
   },
   {
     "slug": "nine-out-of-ten-at-every-step",
+    "theme": "b2b",
     "no": 8,
     "date": "2026-12-04",
     "title": "每一關都有九成把握，為什麼最後沒成？",
@@ -287,6 +295,7 @@
   },
   {
     "slug": "first-page-of-the-proposal",
+    "theme": "b2b",
     "no": 9,
     "date": "2026-12-09",
     "title": "提案的第一頁，放的是你們的公司，還是他的問題？",
@@ -315,6 +324,7 @@
   },
   {
     "slug": "who-names-the-first-number",
+    "theme": "b2b",
     "no": 10,
     "date": "2026-12-16",
     "title": "報價時，誰先開口說數字？",

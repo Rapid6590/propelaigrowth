@@ -1,6 +1,7 @@
 [
   {
     "slug": "ai-as-opportunity-less-own-effort",
+    "theme": "ai",
     "no": 1,
     "date": "2026-12-14",
     "draft": false,
@@ -31,6 +32,7 @@
   },
   {
     "slug": "ai-adoption-stuck-at-58",
+    "theme": "ai",
     "no": 2,
     "date": "2026-12-14",
     "draft": false,
@@ -61,6 +63,7 @@
   },
   {
     "slug": "six-drivers-not-just-training",
+    "theme": "sop",
     "no": 3,
     "date": "2026-12-14",
     "draft": false,
@@ -90,6 +93,7 @@
   },
   {
     "slug": "one-option-too-few-many-too-many",
+    "theme": "b2b",
     "no": 4,
     "date": "2026-12-14",
     "draft": false,
@@ -121,6 +125,7 @@
   },
   {
     "slug": "agreeing-vs-feeling-heard",
+    "theme": "b2b",
     "no": 5,
     "date": "2026-12-14",
     "draft": false,
@@ -151,6 +156,7 @@
   },
   {
     "slug": "ai-recommends-wrong-fund",
+    "theme": "ai",
     "no": 6,
     "date": "2026-12-14",
     "draft": false,
@@ -179,6 +185,7 @@
   },
   {
     "slug": "own-business-81-similar-39",
+    "theme": "big",
     "no": 7,
     "date": "2026-12-20",
     "draft": false,

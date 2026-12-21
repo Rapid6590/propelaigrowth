@@ -1,6 +1,7 @@
 [
   {
     "slug": "proposal-no-reply",
+    "theme": "b2b",
     "pain": "客戶看完提案，為什麼就沒下文？",
     "short": "客戶看完提案沒下文",
     "date": "2026-11-12",
@@ -76,6 +77,7 @@
   },
   {
     "slug": "ai-tool-not-used",
+    "theme": "ai",
     "pain": "AI 工具買了，為什麼沒人用？",
     "short": "AI 工具買了沒人用",
     "date": "2026-11-12",
@@ -151,6 +153,7 @@
   },
   {
     "slug": "sop-not-followed",
+    "theme": "sop",
     "pain": "SOP 寫清楚了，為什麼現場還是照舊？",
     "short": "SOP 寫清楚了現場還是照舊",
     "date": "2026-11-17",
@@ -226,6 +229,7 @@
   },
   {
     "slug": "price-not-just-cheaper",
+    "theme": "b2b",
     "pain": "價格怎麼開、怎麼談，客戶才不會只比便宜？",
     "short": "價格怎麼開怎麼談，客戶才不會只比便宜",
     "date": "2026-11-24",
@@ -301,6 +305,7 @@
   },
   {
     "slug": "new-hire-nobody-guides",
+    "theme": "sop",
     "pain": "新人來了，為什麼沒人帶？",
     "short": "新人來了沒人帶",
     "date": "2026-12-01",
