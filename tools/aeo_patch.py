@@ -41,9 +41,16 @@ Q_COURSES = ('有哪些課？從哪一個開始？',
              '<a href="/surf/">SURF™ 原廠班</a>：歐洲 MINDWORX 的方法，主題是怎麼讓客戶說 YES。'
              '還不確定的話，先做<a href="/quiz/">兩分鐘小測驗</a>，或從 59 分鐘試駕開始。')
 
+# 定位：跟一般業務訓練課的區別（2026-12-26 George 定；買方那一句統一寫「他面對的是什麼」，不寫「眼前是什麼」「處境」）
+Q_TRAIN = ('這跟一般的業務訓練課差在哪？',
+           '一般的業務訓練，教的是賣方的業務每一步該做什麼。我們從另外兩個地方看同一件事。'
+           '<br>第一，業務都知道該怎麼做，實際上有沒有照做？'
+           '<br>第二，業務都做了，買方有沒有照你預期的往下走？他每天收到那麼多見面的要求與報價單，做決定的那一刻，他面對的是什麼？'
+           '<br>兩種課不衝突。上過業務訓練，這兩件事還有一件卡住，就值得看看我們的做法。')
+
 GROUPS = [
     ('關於 Propel AI', [Q_WHAT, Q_BE, Q_AI]),
-    ('這套做法', [Q_DIFF, Q_DESIGN]),
+    ('這套做法', [Q_DIFF, Q_TRAIN, Q_DESIGN]),
     ('費用與時間', [Q_BUDGET, Q_TIME]),
     ('上課', [Q_HOW, Q_COURSES]),
 ]
@@ -59,7 +66,7 @@ def put_ld(s, obj):
 tpl = strip_marked(strip_marked(rd('about/index.html'), 'ld'), 'foot')
 head, rest = tpl[:tpl.index('<main>') + 6], tpl[tpl.index('</main>'):]
 T_FAQ = '常見問題｜Propel AI 啓進智能決策'
-D_FAQ = 'Propel AI 是做什麼的、跟再講一遍和給獎勵差在哪、要花多少預算、多久看得到變化、課怎麼上：九個問題，直接回答。'
+D_FAQ = 'Propel AI 是做什麼的、跟再講一遍和給獎勵差在哪、跟業務訓練課差在哪、要花多少預算、多久看得到變化、課怎麼上：十個問題，直接回答。'
 head = re.sub(r'<title>.*?</title>', f'<title>{T_FAQ}</title>', head)
 head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + D_FAQ, head)
 head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>' + T_FAQ, head)
