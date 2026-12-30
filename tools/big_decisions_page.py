@@ -25,6 +25,7 @@ QUESTIONS = [
     ('已經投了這麼多', '走到一半的案子，怎麼開口說停？', '如果今天才第一次看到它，還會投嗎？'),
 ]
 CHECKLIST = [
+    '關鍵的數字換一種講法，我還會選一樣的嗎？',   # 2026-12-30 加：開場小實驗（得失框架）帶走的一句
     '同類的案子，後來做到幾成？',
     '這份預測裡，最樂觀的假設是哪一個？',
     '除了做與不做，桌上有第二個方案嗎？',
@@ -66,10 +67,10 @@ CSS = '''
 .bd-sheet::before{content:"示意";position:absolute;top:14px;right:16px;font-size:12px;color:var(--accent-ink);border:1px solid var(--accent-ink);border-radius:4px;padding:0 6px}
 .bd-sheet h3{margin:0 0 10px;font-size:16px;color:var(--navy-text);border-bottom:2px solid var(--navy-text);padding-bottom:8px}
 .bd-sheet ul{list-style:none;margin:0;padding:0}
-.bd-sheet li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.5}
+.bd-sheet li{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.5;text-wrap:balance}
 .bd-sheet li:last-child{border-bottom:0}
 .bd-sheet li::before{content:"";flex:0 0 15px;height:15px;margin-top:3px;border:1.5px solid var(--mute);border-radius:3px}
-.bd-sheet li:nth-child(1)::before,.bd-sheet li:nth-child(2)::before,.bd-sheet li:nth-child(4)::before,.bd-sheet li:nth-child(6)::before{background:var(--orange);border-color:var(--orange);box-shadow:inset 0 0 0 2.5px var(--card)}
+.bd-sheet li:nth-child(1)::before,.bd-sheet li:nth-child(2)::before,.bd-sheet li:nth-child(3)::before,.bd-sheet li:nth-child(5)::before,.bd-sheet li:nth-child(7)::before{background:var(--orange);border-color:var(--orange);box-shadow:inset 0 0 0 2.5px var(--card)}
 .bd-do{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
 .bd-do>div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
 .bd-do h3{margin:0 0 6px;font-size:15px;color:var(--navy-text)}
@@ -154,7 +155,7 @@ body = f'''<span class="pill">給老闆、董事、經營團隊與高階主管</
 <h2>帶走一張會前檢核表</h2>
 <div class="bd-two">
 <div><p>課堂上勾出來的問題，最後收成一張表，放在提案資料的第一頁。下一次大決定拍板前，照著問一遍。</p>
-<p>表上的題目會依你們的提案格式調整；這裡看到的是示意。橘色四格，是一小時場會練到的。</p></div>
+<p>表上的題目會依你們的提案格式調整；這裡看到的是示意。橘色五格，是一小時場會練到的。</p></div>
 <div class="bd-sheet"><h3>大決定・會前檢核表</h3><ul>{sheet}</ul></div>
 </div>
 </section>
